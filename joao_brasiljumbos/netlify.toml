@@ -1,4 +1,4 @@
-# Site estático, sem build. As funções em netlify/functions usam o formato
+# Site estático: o build só copia arquivos. As funções em netlify/functions usam o formato
 # moderno (ESM + `export const config`): os endpoints /api/instagram-feed e
 # /api/social-counts e a rotina agendada são declarados no próprio arquivo
 # de cada função.
@@ -7,37 +7,14 @@
 # Na Netlify: Site configuration → Build & deploy → Base directory =
 # "joao_brasiljumbos". Com isso a Netlify lê este arquivo, publica a pasta
 # e instala @netlify/blobs a partir do package.json daqui.
+#
+# Publica só o que o site usa, copiado para dist/. README, package.json e o
+# código das funções não são publicados. Arquivo novo na raiz que o site
+# precise servir (ex.: robots.txt) deve entrar neste comando.
 [build]
-  publish = "."
-  command = ""
+  publish = "dist"
+  command = "rm -rf dist && mkdir dist && cp -r index.html script.js styles.css data assets dist/ && rm -f dist/assets/videos/LEIA-ME.txt"
 
 [functions]
   directory = "netlify/functions"
   node_bundler = "esbuild"
-
-# A Netlify publica a pasta inteira: estes arquivos são internos. As funções
-# não são afetadas (elas são publicadas à parte, em /.netlify/functions).
-
-[[redirects]]
-  from = "/README.md"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/package.json"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/netlify/*"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/assets/videos/LEIA-ME.txt"
-  to = "/404.html"
-  status = 404
-  force = true

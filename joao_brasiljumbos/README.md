@@ -352,8 +352,8 @@ reais e remova o atributo `hidden` da `<section id="depoimentos">`.
 
 1. Conecte o repositório (ou arraste a pasta em app.netlify.com/drop para um
    teste rápido).
-2. Build command: nenhum. Publish directory: `joao_brasiljumbos` (ou a raiz,
-   dependendo de como o repositório for organizado).
+2. Base directory: `joao_brasiljumbos`. O `netlify.toml` define o resto: copia
+   só os arquivos públicos para `dist/` e publica essa pasta.
 3. Configure as variáveis de ambiente do Instagram (seção acima). A
    Netlify instala `@netlify/blobs` a partir do `package.json` sozinha.
 4. Aponte o domínio `www.brasiljumbos.com.br` nas configurações de domínio
