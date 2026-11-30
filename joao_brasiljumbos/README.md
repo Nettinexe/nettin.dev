@@ -39,7 +39,7 @@ joao_brasiljumbos/
       pirarara.webp         (não usado no momento)
       tucunare.webp         pilar 03 "O que é aquarismo jumbo?"
       pirarucu.webp         fundo de "O que você encontra"
-      tumb*.webp            thumbnails do fallback estático de vídeos
+      tumb*.webp            thumbnails antigas do fallback (não usadas)
       og-brasil-jumbos.jpg  preview social (og:image / twitter:image)
       favicon-*.png         peixe do logotipo, branco sobre preto
       icone.svg             logo ANTIGO (JPEG embrulhado em SVG) — não usado

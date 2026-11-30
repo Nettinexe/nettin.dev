@@ -6,6 +6,8 @@
  * quando a API não responde E não existe nenhum cache — por exemplo, antes
  * de o token ser configurado ou ao abrir o site localmente sem a Netlify.
  * Mantenha aqui CINCO vídeos reais: é o que o visitante vê no pior caso.
+ * Reels copiados do Instagram em 30/11/2026. Item sem imagem e sem link
+ * não é exibido.
  *
  * ---------------------------------------------------------------------------
  * COMO CONFIGURAR
@@ -47,43 +49,43 @@
  */
 window.BRASIL_JUMBOS_LATEST_VIDEOS = [
   {
-    /* 1 — mais recente */
-    thumbnail: "assets/images/tumbMulherpegaCascudogigantenaamazônia.webp",
-    url: "https://www.instagram.com/reel/DdZh1lSp_Du/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-    title: "Mulher pega Cascudo gigante na amazônia!!",
-    width: 1080,
-    height: 1920,
+    /* 1 */
+    thumbnail: "assets/videos/video-01.webp",
+    url: "https://www.instagram.com/reel/DgYOELCTMYn/",
+    title: "Chegou a época dos tucunarés!! 😳",
+    width: 394,
+    height: 699,
   },
   {
     /* 2 */
-    thumbnail: "assets/images/tumbCascudosecovoltaavidadeformamilagrosa.webp",
-    url: "https://www.instagram.com/reel/DdZl8gtpWU2/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-    title: "Cascudo seco volta a vida de forma milagrosa?",
-    width: 1080,
-    height: 1920,
+    thumbnail: "assets/videos/video-02.webp",
+    url: "https://www.instagram.com/reel/DgX8oDyhQva/",
+    title: "Pense bem antes de se aproximar desse Peixe!! 😳",
+    width: 394,
+    height: 699,
   },
   {
     /* 3 */
-    thumbnail: "assets/images/tumbPorqueaLulamudadecorquandoabatida.webp",
-    url: "https://www.instagram.com/reel/DdM0LygJ-Sf/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==",
-    title: "Por que a Lula muda de cor quando abatida?",
-    width: 1080,
-    height: 1920,
+    thumbnail: "assets/videos/video-03.webp",
+    url: "https://www.instagram.com/reel/DgVnh6oTw0v/",
+    title: "Moreia faminta ataca Baiacu de forma impressionante!! 😳",
+    width: 394,
+    height: 699,
   },
   {
-    /* 4 — PREENCHER: thumbnail WebP 9:16 + link do Reel */
-    thumbnail: "",
-    url: "",
-    title: "",
-    width: 1080,
-    height: 1920,
+    /* 4 */
+    thumbnail: "assets/videos/video-04.webp",
+    url: "https://www.instagram.com/reel/DgS3A-9h46G/",
+    title: "O que está acontecendo nesse aquário assusta muita gente! 😳",
+    width: 394,
+    height: 699,
   },
   {
-    /* 5 — PREENCHER: thumbnail WebP 9:16 + link do Reel */
-    thumbnail: "",
-    url: "",
-    title: "",
-    width: 1080,
-    height: 1920,
+    /* 5 */
+    thumbnail: "assets/videos/video-05.webp",
+    url: "https://www.instagram.com/reel/DgSwacQB3Mg/",
+    title: "Idosa fica cercada de enguias elétricas? 😳😨",
+    width: 394,
+    height: 699,
   },
 ];

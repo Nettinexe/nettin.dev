@@ -14,3 +14,30 @@
 [functions]
   directory = "netlify/functions"
   node_bundler = "esbuild"
+
+# A Netlify publica a pasta inteira: estes arquivos são internos. As funções
+# não são afetadas (elas são publicadas à parte, em /.netlify/functions).
+
+[[redirects]]
+  from = "/README.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/assets/videos/LEIA-ME.txt"
+  to = "/404.html"
+  status = 404
+  force = true

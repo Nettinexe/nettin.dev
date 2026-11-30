@@ -323,7 +323,9 @@
     /* A lista já chega em ordem cronológica (mais recente primeiro) e é
        renderizada assim, da esquerda para a direita. Nenhum card tem papel
        especial: todos recebem a mesma classe. */
-    var list = videos.slice(0, VIDEOS_TO_SHOW);
+    var list = videos.filter(function (v) {
+      return v && ((v.url || "").trim() || (v.thumbnail || "").trim()); /* item vazio não vira card */
+    }).slice(0, VIDEOS_TO_SHOW);
 
     function buildCard(v, index) {
       if (!v) return null;
