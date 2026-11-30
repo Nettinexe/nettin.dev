@@ -20,6 +20,7 @@
  */
 import { createHash } from "node:crypto";
 import { getStore } from "@netlify/blobs";
+import { beholdUrl, getBehold, toGraphItems } from "./behold.mjs";
 
 export const CACHE_TTL_MS = 45 * 60 * 1000;            // faixa pedida: 30–60 min
 export const TOKEN_REFRESH_AFTER_MS = 5 * 24 * 3600e3; // renova a cada ~5 dias
@@ -207,6 +208,15 @@ async function fetchFromGraph() {
  *                                                 (data/latest-videos.js)
  */
 export async function getFeed({ force = false } = {}) {
+  /* Com BEHOLD_FEED_URL, os vídeos vêm do Behold, que tem cache próprio
+     (`force` não se aplica: cada consulta conta no limite do plano). */
+  if (beholdUrl()) {
+    const { data, fetchedAt, error } = await getBehold();
+    const items = data ? normalize(toGraphItems(data)) : [];
+    if (!items.length) return { source: "fallback", stale: false, fetchedAt: null, items: [] };
+    return { source: "behold", stale: Boolean(error), fetchedAt, items };
+  }
+
   const cached = await readJSON("feed");
   const age = cached ? Date.now() - cached.fetchedAt : Infinity;
 

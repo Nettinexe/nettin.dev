@@ -22,6 +22,7 @@
  */
 import { getStore } from "@netlify/blobs";
 import { currentToken } from "./instagram.mjs";
+import { beholdUrl, getBehold } from "./behold.mjs";
 
 export const COUNTS_TTL_MS = 3 * 3600e3; // seguidores mudam devagar: 3 h basta
 const FETCH_TIMEOUT_MS = 8000;
@@ -93,6 +94,11 @@ function asCount(value) {
    lança erro se estiver configurada e falhar.
    -------------------------------------------------------------------------- */
 async function instagram() {
+  if (beholdUrl()) {
+    const { data, error } = await getBehold();
+    if (!data) throw new Error(`Behold: ${error}`);
+    return asCount(data.followersCount);
+  }
   const current = await currentToken();
   if (!current) return null;
   const version = env("INSTAGRAM_GRAPH_VERSION");
@@ -168,12 +174,16 @@ const SOURCES = { instagram, youtube, facebook, tiktok };
 /** Redes com credencial presente agora (sem chamar API nenhuma). */
 function configuredNetworks() {
   const has = {
-    instagram: env("INSTAGRAM_ACCESS_TOKEN"),
+    instagram: beholdUrl() || env("INSTAGRAM_ACCESS_TOKEN"),
     youtube: env("YOUTUBE_API_KEY"),
     facebook: env("FACEBOOK_PAGE_ID") && env("FACEBOOK_PAGE_TOKEN"),
     tiktok: env("TIKTOK_CLIENT_KEY") && env("TIKTOK_CLIENT_SECRET") && env("TIKTOK_REFRESH_TOKEN"),
   };
-  return NETWORKS.filter((n) => has[n]).join(",");
+  /* A origem do Instagram entra na chave: trocar Meta por Behold também
+     descarta o cache. */
+  return NETWORKS.filter((n) => has[n])
+    .map((n) => (n === "instagram" && beholdUrl() ? "instagram:behold" : n))
+    .join(",");
 }
 
 /**

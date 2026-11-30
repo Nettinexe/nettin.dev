@@ -274,6 +274,19 @@ thumbnails em 9:16 para não haver recorte.
 - Em `prefers-reduced-motion`, nada se desloca: o destaque vem só de borda e
   sombra.
 
+## Instagram via Behold (sem app da Meta)
+
+Com `BEHOLD_FEED_URL` (feed JSON do behold.so) na Netlify, vídeos e
+seguidores vêm do Behold, com prioridade sobre o token da Meta
+(`lib/behold.mjs`). Sem ela, vale a automação da seção seguinte.
+
+- Uma consulta a cada 6 h serve os dois (~120/mês; o plano grátis permite
+  1.200 e pausa a conta ao passar). O plano grátis atualiza 1x por dia.
+- Só aceita o feed de @brasiljumbos. Em falha, usa o último resultado e
+  tenta de novo em 1 h; sem resultado, vale o fallback estático.
+- Se o João trocar a senha ou a privacidade, precisa autorizar de novo.
+- Conferir: `/api/instagram-feed` mostra `source: "behold"`.
+
 ## Automação do Instagram (aprovada pelo cliente)
 
 ```

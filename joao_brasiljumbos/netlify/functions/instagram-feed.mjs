@@ -6,7 +6,7 @@
  *
  * Resposta:
  *   {
- *     source: "api" | "cache" | "fallback",
+ *     source: "behold" | "api" | "cache" | "fallback",
  *     stale: boolean,          // true = API falhou e este é o último cache
  *     fetchedAt: number|null,
  *     items: [{ id, type, url, thumbnail, title, timestamp }]
