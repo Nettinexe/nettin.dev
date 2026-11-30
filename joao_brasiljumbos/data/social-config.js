@@ -12,6 +12,5 @@
 window.BRASIL_JUMBOS_SOCIAL_COUNTS = {
   instagram: 933000,
   youtube: 629000,
-  facebook: 556000,
-  tiktok: 766000,
+  /* Facebook e TikTok: sem número, só o botão (decisão do João, nov/2026). */
 };

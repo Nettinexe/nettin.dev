@@ -188,6 +188,10 @@ já ter funcionado, vale o último número do cache. O YouTube aparece como
 
 Para conferir: abra `/api/social-counts` no site publicado.
 
+> **Facebook e TikTok não exibem seguidores** (decisão do João, nov/2026):
+> os cards são só o botão de acesso. O código das duas redes em
+> `lib/social.mjs` fica inativo, sem credenciais.
+
 ## Números fixos de reserva
 
 Edite `data/social-config.js`. Enquanto um valor estiver `null`, o número
