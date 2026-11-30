@@ -10,7 +10,7 @@
  * no site — nenhuma métrica é inventada.
  */
 window.BRASIL_JUMBOS_SOCIAL_COUNTS = {
-  instagram: 1000000,
+  instagram: 933000,
   youtube: 629000,
   facebook: 556000,
   tiktok: 766000,
