@@ -10,10 +10,10 @@
 #
 # Publica só o que o site usa, copiado para dist/. README, package.json e o
 # código das funções não são publicados. Arquivo novo na raiz que o site
-# precise servir (ex.: robots.txt) deve entrar neste comando.
+# precise servir deve entrar neste comando (robots.txt e sitemap.xml já estão).
 [build]
   publish = "dist"
-  command = "rm -rf dist && mkdir dist && cp -r index.html script.js styles.css data assets dist/ && rm -f dist/assets/videos/LEIA-ME.txt"
+  command = "rm -rf dist && mkdir dist && cp -r index.html script.js styles.css robots.txt sitemap.xml data assets dist/ && rm -f dist/assets/videos/LEIA-ME.txt"
 
 [functions]
   directory = "netlify/functions"

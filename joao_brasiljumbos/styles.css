@@ -1753,6 +1753,12 @@ html.menu-open body{ overflow:hidden; }
 .site-footer__credits{ font-size:.72rem; line-height:1.6; color: var(--gray-1); opacity:.75; max-width: 110ch; }
 .site-footer__credits a{ text-decoration: underline; text-underline-offset: 2px; }
 .site-footer__credits a:hover{ color: var(--white); }
+/* Celular: links dos créditos com área de toque de ~24px de altura e sem
+   quebrar no meio ("CC BY 2.0" numa linha só). Só a entrelinha cresce. */
+@media (max-width: 767px){
+  .site-footer__credits{ line-height: 2.1; }
+  .site-footer__credits a{ display:inline-block; padding-block: .35rem; line-height: 1.2; white-space: nowrap; }
+}
 .site-footer__dev{ font-size:.75rem; color: var(--gray-1); }
 .site-footer__dev a{ display:inline-block; padding-block:.4rem; color: var(--white); text-decoration: underline; text-underline-offset: 3px; transition: color .2s; }
 .site-footer__dev a:hover{ color: var(--red); }
