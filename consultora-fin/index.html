@@ -355,6 +355,17 @@
       50%       { box-shadow: 0 8px 26px rgba(37,211,102,.45), 0 0 0 16px rgba(37,211,102,0); }
     }
 
+    /* ================= AVISO DE PROTÓTIPO ================= */
+    .aviso-modal {
+      background: var(--pinho);
+      color: #fff;
+      border: 1px solid rgba(184,150,62,.35);
+      border-radius: var(--radius);
+    }
+    .aviso-icone { font-size: 2.2rem; color: var(--dourado); display: block; margin-bottom: .8rem; }
+    .aviso-modal .modal-title { font-family: var(--font-display); }
+    .aviso-modal p { color: rgba(255,255,255,.78); }
+
     /* ================= ACESSIBILIDADE: movimento reduzido ================= */
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -370,6 +381,23 @@
   </style>
 </head>
 <body>
+
+  <!-- ============================================================
+       AVISO DE PROTÓTIPO — exibido automaticamente ao abrir a página
+       ============================================================ -->
+  <div class="modal fade" id="modalAviso" tabindex="-1" aria-labelledby="modalAvisoLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content aviso-modal">
+        <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        <div class="modal-body text-center p-4 p-md-5">
+          <i class="bi bi-info-circle aviso-icone" aria-hidden="true"></i>
+          <h2 id="modalAvisoLabel" class="modal-title h5 mb-2">Aviso</h2>
+          <p class="mb-4">Essa página é um protótipo demonstrativo. Todas as informações utilizadas são fictícias.</p>
+          <button type="button" class="btn btn-acao" data-bs-dismiss="modal">Entendi</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- ============================================================
        NAVBAR
@@ -468,7 +496,7 @@
           </h2>
           <p class="text-suave mt-3 revela" data-atraso="1">Sou contadora de formação e, há quase dez anos, trabalho lado a lado com comerciantes, prestadores de serviço e pequenas indústrias da Zona da Mata. Comecei cuidando do caixa do negócio da minha família e descobri ali a minha missão: traduzir números em decisões simples. Meu trabalho une técnica e escuta — antes de qualquer planilha, eu quero entender a sua realidade.</p>
           <div class="mt-3 revela" data-atraso="2">
-            <div class="credencial"><i class="bi bi-patch-check-fill"></i><span>Bacharel em Ciências Contábeis (UFJF) · Registro CRC-MG 999.999</span></div>
+            <div class="credencial"><i class="bi bi-patch-check-fill"></i><span>Bacharel em Ciências Contábeis (UFJF) · Registro CRC-MG 108.542/O-7</span></div>
             <div class="credencial"><i class="bi bi-patch-check-fill"></i><span>Especialista em Finanças Corporativas e Controladoria (FGV)</span></div>
             <div class="credencial"><i class="bi bi-patch-check-fill"></i><span>Mais de 120 pequenos negócios atendidos desde 2016</span></div>
           </div>
@@ -650,14 +678,14 @@
 
           <div class="mt-3 revela" data-atraso="2">
             <div class="contato-item"><i class="bi bi-whatsapp"></i><div><a href="https://wa.me/99999999999" target="_blank" rel="noopener">(99) 99999-9999</a><div class="text-suave small">WhatsApp — resposta rápida</div></div></div>
-            <div class="contato-item"><i class="bi bi-envelope"></i><div><a href="mailto:email@exemplo.com.br">email@exemplo.com.br</a><div class="text-suave small">E-mail profissional</div></div></div>
+            <div class="contato-item"><i class="bi bi-envelope"></i><div><a href="mailto:contato@marcelaantunes.com.br">contato@marcelaantunes.com.br</a><div class="text-suave small">E-mail profissional</div></div></div>
             <div class="contato-item"><i class="bi bi-geo-alt"></i><div><span class="fw-medium">Juiz de Fora – MG · atendimento online para todo o Brasil</span><div class="text-suave small">Presencial e a distância</div></div></div>
           </div>
 
           <div class="redes mt-4 revela" data-atraso="3">
-            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="https://instagram.com/marcelaantunes.fin" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://linkedin.com/in/marcelaantunes" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://youtube.com/@marcelaantunesfin" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
           </div>
         </div>
 
@@ -790,6 +818,9 @@
 
     // 5) Ano atual no footer
     document.getElementById('anoAtual').textContent = new Date().getFullYear();
+
+    // 6) Aviso de protótipo — exibido automaticamente ao abrir a página
+    new bootstrap.Modal(document.getElementById('modalAviso')).show();
   </script>
 </body>
 </html>
