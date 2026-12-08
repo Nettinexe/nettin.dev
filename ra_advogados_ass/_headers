@@ -1,0 +1,16 @@
+# Cache headers para deploy no Netlify.
+# Sem efeito nenhum se o projeto continuar hospedado no GitHub Pages — lá o
+# Cache-Control é definido pelo próprio GitHub e não é configurável via arquivo
+# de projeto (é a limitação de TTL ~10min apontada pelo PageSpeed, ver PRIORIDADE 15/16).
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/img/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.svg
+  Cache-Control: public, max-age=31536000, immutable
+
+/index.html
+  Cache-Control: no-cache

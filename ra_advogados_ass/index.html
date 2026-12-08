@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Robson Viviani | Advocacia Criminal, Cível e Execução Penal</title>
+<meta name="description" content="Conheça a atuação do advogado Robson Viviani em Direito Criminal, Tribunal do Júri, Execução Penal e Direito Cível, com atendimento em Juiz de Fora, Santos Dumont e região.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Robson Viviani — Advocacia">
+<meta property="og:title" content="Robson Viviani | Advocacia Criminal, Cível e Execução Penal">
+<meta property="og:description" content="Conheça a atuação do advogado Robson Viviani em Direito Criminal, Tribunal do Júri, Execução Penal e Direito Cível, com atendimento em Juiz de Fora, Santos Dumont e região.">
+<meta property="og:image" content="foto3.webp">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Robson Viviani | Advocacia Criminal, Cível e Execução Penal">
+<meta name="twitter:description" content="Conheça a atuação do advogado Robson Viviani em Direito Criminal, Tribunal do Júri, Execução Penal e Direito Cível, com atendimento em Juiz de Fora, Santos Dumont e região.">
+<meta name="twitter:image" content="foto3.webp">
+
+<!-- PUBLICAÇÃO: descomentar quando a URL definitiva existir; criar também sitemap.xml e robots.txt
+<link rel="canonical" href="[INSERIR URL REAL]"> -->
+
+<!-- Fontes auto-hospedadas (ver PRIORIDADE 01/02 do relatório de performance):
+     preload apenas dos 2 arquivos usados acima da dobra (serifada do H1 + sans do corpo/eyebrow/botão). -->
+<link rel="preload" href="fonts/fraunces-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Preload responsivo da imagem LCP (foto2 — Hero). Duas variantes de tipo:
+     o navegador só busca a que suportar; nenhum outro asset abaixo da dobra é priorizado. -->
+<link rel="preload" as="image" type="image/avif" href="foto2-960.avif" imagesrcset="img/foto2-480.avif 480w, img/foto2-720.avif 720w, img/foto2-960.avif 960w, img/foto2-1280.avif 1280w" imagesizes="(max-width:991px) 100vw, 46vw">
+<link rel="preload" as="image" type="image/webp" href=" foto2-960.webp" imagesrcset="img/foto2-480.webp 480w, img/foto2-720.webp 720w, img/foto2-960.webp 960w, img/foto2-1280.webp 1280w" imagesizes="(max-width:991px) 100vw, 46vw">
+
+<style>
+@font-face{
+  font-family:"Fraunces";
+  font-style:normal;
+  font-weight:400 500;
+  font-display:swap;
+  src:url("fonts/fraunces-latin-var.woff2") format("woff2");
+}
+@font-face{
+  font-family:"Fraunces";
+  font-style:italic;
+  font-weight:400;
+  font-display:swap;
+  src:url("fonts/fraunces-latin-italic-var.woff2") format("woff2");
+}
+@font-face{
+  font-family:"Inter";
+  font-style:normal;
+  font-weight:400 700;
+  font-display:swap;
+  src:url("fonts/inter-latin-var.woff2") format("woff2");
+}
+/* ==========================================================
+   ADVOCACIA CRIMINAL CLÁSSICA CONTEMPORÂNEA — Robson Viviani
+   Sistema "dossiê editorial": numerais, ledgers, cortes retos.
+   ========================================================== */
+:root{
+  --navy-deep:#081624;
+  --navy:#102D46;
+  --graphite:#191B1D;
+  --ivory:#F1ECE2;
+  --white-warm:#FAF8F3;
+  --gold:#B69A63;
+  --gold-soft:#D4C29A;
+  --text-dark:#1C1D1D;
+  --text-soft:#5B5D5C;
+  --on-dark:#FAF8F3;
+  --on-dark-2:#D2D0CA;
+  --on-dark-3:#A2A8AA;
+  --on-dark-soft:var(--on-dark-2);
+  --line-dark:rgba(182,154,99,.24);
+  --line-light:rgba(16,45,70,.15);
+
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Inter","Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+
+  --t--1:clamp(.72rem,.69rem + .14vw,.79rem);
+  --t-0:clamp(.96rem,.93rem + .15vw,1.02rem);
+  --t-1:clamp(1.08rem,1.01rem + .3vw,1.24rem);
+  --t-2:clamp(1.5rem,1.28rem + .9vw,2.1rem);
+  --t-3:clamp(2.05rem,1.6rem + 1.9vw,3.15rem);
+  --t-4:clamp(2.5rem,1.5rem + 4.2vw,4.7rem);
+
+  --s-1:.5rem; --s-2:1rem; --s-3:1.6rem; --s-4:2.4rem; --s-5:3.6rem;
+  --band:clamp(4.5rem,9vw,7.5rem);
+  --shell:1280px;
+  --measure:1180px;
+  --r:3px;
+  --r-img:18px;
+  --ease:cubic-bezier(.19,.68,.24,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px;overflow-x:hidden}
+body{
+  margin:0;background:var(--white-warm);color:var(--text-dark);
+  font-family:var(--sans);font-size:var(--t-0);line-height:1.62;font-weight:400;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.01em;margin:0}
+p{margin:0 0 var(--s-2)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:1px}
+
+.shell{width:min(100% - 2.75rem,var(--shell));margin-inline:auto}
+.col{width:min(100% - 2.75rem,var(--measure));margin-inline:auto}
+.band{padding-block:var(--band);position:relative}
+.band--deep{background:var(--navy-deep);color:var(--on-dark)}
+.band--navy{background:var(--navy);color:var(--on-dark)}
+.band--ivory{background:var(--ivory)}
+.band--warm{background:var(--white-warm)}
+
+.eyebrow{
+  display:block;font-family:var(--sans);font-size:var(--t--1);font-weight:600;
+  letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 1.1rem;
+  padding-bottom:.85rem;border-bottom:1px solid var(--line-dark);
+}
+.eyebrow--dark{color:var(--navy);border-color:var(--line-light)}
+
+.h-xl{font-size:var(--t-4);line-height:1.02}
+.h-lg{font-size:var(--t-3)}
+.h-md{font-size:var(--t-2)}
+.lede{font-size:var(--t-1);color:var(--on-dark-soft);line-height:1.6;max-width:52ch;font-weight:400}
+.band--ivory .lede,.band--warm .lede{color:var(--text-soft)}
+.measure{max-width:19ch}
+.measure-lg{max-width:30ch}
+
+/* Botões ------------------------------------------------------ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  min-height:52px;padding:.9rem 2rem;border-radius:var(--r);
+  font-family:var(--sans);font-size:.875rem;font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;text-decoration:none;border:1px solid transparent;cursor:pointer;
+  transition:transform .3s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease);
+}
+.btn--gold{background:var(--gold);color:var(--navy-deep)}
+.btn--gold:hover{background:var(--gold-soft);transform:translateY(-2px)}
+.link{
+  display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;
+  font-size:.875rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  padding-bottom:.35rem;border-bottom:1px solid var(--line-dark);color:inherit;
+  transition:border-color .3s var(--ease),gap .3s var(--ease);
+}
+.link:hover{border-color:var(--gold);gap:.85rem}
+.link--dark{border-color:var(--line-light)}
+.link--dark:hover{border-color:var(--navy)}
+.btns{display:flex;flex-wrap:wrap;align-items:center;gap:2rem;margin-top:var(--s-4)}
+
+/* Cabeçalho ---------------------------------------------------- */
+.hd{position:fixed;top:0;left:0;right:0;z-index:70;background:transparent;transition:background-color .4s var(--ease),box-shadow .4s var(--ease)}
+.hd.solid{background:rgba(8,22,36,.94);backdrop-filter:saturate(140%) blur(8px);box-shadow:0 1px 0 var(--line-dark)}
+.hd__in{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);min-height:78px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:.65rem;color:var(--on-dark)}
+.brand__name{display:block;font-family:var(--serif);font-size:1.2rem;line-height:1.1;font-weight:500}
+.brand__role{display:block;font-size:.6rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-soft);margin-top:.2rem}
+.nav{display:flex;align-items:center;gap:2.1rem}
+.nav a{text-decoration:none;font-size:.83rem;letter-spacing:.02em;color:var(--on-dark-2);position:relative;padding:.3rem 0}
+.nav a::before{content:"";position:absolute;left:0;top:.15rem;width:3px;height:3px;background:var(--gold);opacity:0;transition:opacity .3s var(--ease)}
+.nav a{padding-left:0}
+.nav a:hover{color:var(--on-dark)}
+.hd .btn{min-height:44px;padding:.55rem 1.3rem}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line-dark);background:transparent;align-items:center;justify-content:center;cursor:pointer}
+.burger i{display:block;width:16px;height:1px;background:var(--gold-soft);position:relative}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0;width:16px;height:1px;background:var(--gold-soft)}
+.burger i::before{top:-5px}.burger i::after{top:5px}
+
+.panel{position:fixed;inset:0;z-index:90;background:var(--navy-deep);color:var(--on-dark);padding:1.1rem;display:flex;flex-direction:column;transform:translateY(-100%);visibility:hidden;transition:transform .45s var(--ease),visibility .45s}
+.panel.open{transform:none;visibility:visible}
+.panel__top{display:flex;align-items:center;justify-content:space-between}
+.panel__x{width:44px;height:44px;border:1px solid var(--line-dark);background:transparent;font-size:1.4rem;line-height:1;color:var(--gold-soft);cursor:pointer}
+.panel nav{display:flex;flex-direction:column;margin-top:var(--s-4)}
+.panel nav a{text-decoration:none;font-family:var(--serif);font-size:1.55rem;font-weight:400;color:var(--on-dark);padding:.7rem 0;border-bottom:1px solid var(--line-dark)}
+.panel .btn{margin-top:auto;width:100%}
+
+/* HERO — composição em bloco único com ledger de fatos ---------- */
+.hero{background:var(--navy-deep);color:var(--on-dark);position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(1100px 560px at 88% -8%, rgba(182,154,99,.13), transparent 60%),
+    radial-gradient(820px 520px at -10% 100%, rgba(16,45,70,.6), transparent 60%);
+}
+.hero__top{display:grid;grid-template-columns:1.08fr .92fr;align-items:end;min-height:min(92vh,860px)}
+.hero__copy{padding:clamp(7.5rem,13vw,10rem) clamp(1.75rem,4.5vw,4.5rem) var(--s-5) clamp(1.75rem,4.5vw,4.5rem);display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.hero__eyebrow{font-size:var(--t--1);font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin:0 0 var(--s-3)}
+.hero__eyebrow br{display:none}
+.hero__title{font-size:var(--t-4);max-width:13ch;font-weight:400}
+.hero__sub{max-width:42ch;margin-top:var(--s-3)}
+
+.hero__figure{
+  position:relative;align-self:end;width:100%;aspect-ratio:4/5;
+  max-height:clamp(520px,74vw,860px);margin:0 clamp(.75rem,2vw,1.5rem) clamp(.75rem,2vw,1.5rem) 0;
+}
+.hero__figure picture{display:block;width:100%;height:100%}
+.hero__figure img{
+  width:100%;height:100%;object-fit:cover;object-position:center 12%;
+  border-radius:var(--r-img);filter:saturate(1.02) drop-shadow(0 20px 32px rgba(0,0,0,.35));
+  -webkit-mask-image:linear-gradient(to bottom,#000 76%,transparent 100%);
+          mask-image:linear-gradient(to bottom,#000 76%,transparent 100%);
+}
+
+.hero__ledger{border-top:1px solid var(--line-dark);position:relative;z-index:2}
+.ledger{display:grid;grid-template-columns:repeat(4,1fr)}
+.ledger__cell{padding:1.5rem clamp(1.75rem,4.5vw,4.5rem);border-left:1px solid var(--line-dark)}
+.ledger__cell:first-child{border-left:none}
+.ledger__label{display:block;font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-3);margin-bottom:.4rem}
+.ledger__value{display:block;font-family:var(--serif);font-size:1.22rem;font-weight:400;color:var(--on-dark)}
+
+/* ATUAÇÃO — lista numerada, sem cartões -------------------------- */
+.list-num{margin-top:var(--s-4);border-top:1px solid var(--line-dark)}
+.list-num__row{display:grid;grid-template-columns:6rem 1fr;gap:var(--s-3);padding:var(--s-4) 0;border-bottom:1px solid var(--line-dark);align-items:baseline}
+.list-num__n{font-family:var(--serif);font-size:1.7rem;font-weight:400;color:var(--gold);line-height:1}
+.list-num__row h3{font-size:2.1rem;color:var(--on-dark);margin-bottom:.9rem;font-weight:400}
+.list-num__row p{margin:0;color:var(--on-dark-2);max-width:56ch;font-size:1rem}
+
+/* COMO FUNCIONA — numerais em contorno ---------------------------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s-3);margin-top:var(--s-5)}
+.step__n{
+  font-family:var(--serif);font-size:clamp(3rem,5vw,4.2rem);line-height:1;font-weight:500;
+  color:transparent;-webkit-text-stroke:1.3px var(--navy);letter-spacing:-.02em;display:block;margin-bottom:1rem;
+}
+.step h3{font-size:.92rem;letter-spacing:.09em;text-transform:uppercase;font-family:var(--sans);font-weight:700;color:var(--navy);margin-bottom:.6rem}
+.step p{margin:0;font-size:.97rem;color:var(--text-soft)}
+.aviso{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px dashed var(--line-light);font-size:.85rem;color:var(--text-soft);max-width:64ch}
+.aviso--dark{border-color:var(--line-dark);color:var(--on-dark-3)}
+
+/* MARQUEE ----------------------------------------------------------- */
+.marquee{background:var(--navy-deep);border-block:1px solid var(--line-dark);overflow:hidden;padding-block:1.15rem}
+.marquee__track{display:flex;width:max-content;gap:2.75rem;animation:marquee 48s linear infinite}
+.marquee__set{display:flex;align-items:center;gap:2.75rem;flex:none}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:1.2rem;font-weight:400;color:var(--gold-soft);white-space:nowrap}
+.marquee span.dot{color:var(--gold);font-size:.65rem;font-style:normal}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* SOBRE — foto emoldurada com bordas arredondadas ------------------------------- */
+.sobre{background:var(--navy-deep);color:var(--on-dark);display:grid;grid-template-columns:1.05fr .95fr;align-items:center}
+.sobre__copy{padding:var(--band) clamp(1.75rem,4.5vw,4.5rem)}
+.sobre__copy .lede{margin-bottom:var(--s-2)}
+.pull{font-family:var(--serif);font-style:italic;font-size:var(--t-2);line-height:1.32;color:var(--gold-soft);font-weight:400;margin:var(--s-3) 0 var(--s-4)}
+.ledger--v{border-top:1px solid var(--line-dark);margin-top:var(--s-3)}
+.ledger--v .row{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line-dark);font-size:.92rem}
+.ledger--v .row b{font-weight:500;color:var(--on-dark)}
+.ledger--v .row span{color:var(--on-dark-2);text-align:right}
+
+.sobre__figure{position:relative;aspect-ratio:4/5;margin:var(--s-4) clamp(3.5rem,9vw,8rem) var(--s-4) 0}
+.sobre__figure picture{display:block;width:100%;height:100%}
+.sobre__figure img{
+  width:100%;height:100%;object-fit:cover;object-position:center 15%;display:block;
+  border-radius:var(--r-img);box-shadow:0 26px 50px rgba(0,0,0,.4);
+}
+
+/* PRINCÍPIOS — numerais romanos ------------------------------------------- */
+.principios{display:grid;grid-template-columns:repeat(3,1fr);margin-top:0}
+.principio{padding:var(--s-4) clamp(1.75rem,4.5vw,4.5rem);border-left:1px solid var(--line-dark)}
+.principio:first-child{border-left:none}
+.principio__n{display:block;font-family:var(--serif);font-size:1.3rem;color:var(--gold);margin-bottom:1rem;font-weight:400}
+.principio h3{font-size:.92rem;letter-spacing:.1em;text-transform:uppercase;font-family:var(--sans);font-weight:700;color:var(--on-dark);margin-bottom:.55rem}
+.principio p{margin:0;font-size:.97rem;color:var(--on-dark-2)}
+
+/* ÁREAS DO CÍVEL — lista discreta dentro da linha 04 (Direito Cível) -------- */
+.civel-areas{display:flex;flex-wrap:wrap;gap:.55rem 1.5rem;margin-top:1.1rem}
+.civel-areas span{font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--on-dark-3)}
+.civel-areas span.dot{color:var(--gold);font-size:.5rem}
+
+/* CTA FINAL — foto ocupando toda a coluna direita ---------------------------- */
+.cta{background:var(--navy-deep);color:var(--on-dark);position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(900px 520px at 12% 120%, rgba(182,154,99,.15), transparent 60%)}
+.cta__row{display:grid;grid-template-columns:1.2fr .8fr;align-items:stretch;min-height:min(88vh,780px)}
+.cta__copy{padding:var(--band) clamp(1.75rem,4.5vw,4.5rem);display:flex;flex-direction:column;justify-content:center}
+.cta h2{font-size:var(--t-3);max-width:13ch;font-weight:400}
+.cta__figure{position:relative;height:100%;padding:var(--s-4) clamp(1.5rem,4vw,3rem) var(--s-4) 0}
+.cta__figure picture{display:block;width:100%;height:100%}
+.cta__figure img{
+  width:100%;height:100%;object-fit:cover;object-position:center 8%;
+  border-radius:var(--r-img);
+  box-shadow:0 26px 50px rgba(0,0,0,.4);
+}
+
+/* RODAPÉ -------------------------------------------------------------------- */
+.ft{background:var(--navy-deep);color:var(--on-dark);border-top:1px solid var(--line-dark)}
+.ft__ledger{border-bottom:1px solid var(--line-dark)}
+.ft__brandrow{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);padding:var(--s-4) 0}
+.ft__brand{display:flex;align-items:center;gap:.7rem}
+
+/* Logotipo RA — img/logotipo.webp já vem pré-recortado (ver PRIORIDADE 10 do
+   relatório de performance: era um SVG com JPEG embutido de ~104 KB, sem
+   alpha; agora é um WebP de ~6 KB, cortado nos limites reais do logotipo).
+   O painel marfim absorve o fundo branco do arquivo de forma intencional. */
+.ra-logo{display:inline-flex;background:var(--white-warm);border-radius:6px;padding:.4rem .6rem;flex:none}
+.ra-logo img{display:block;width:100px;height:auto}
+.ft__base{padding:var(--s-3) 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.85rem;color:var(--on-dark-3)}
+.ft__base a{color:var(--gold-soft);text-decoration:none}
+
+/* Revelação ao rolar (só com JS) -------------------------------------------- */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv-img{opacity:0;transform:scale(1.03);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+.js .rv.in,.js .rv-img.in{opacity:1;transform:none}
+.js .rv[data-d="1"]{transition-delay:.07s}
+.js .rv[data-d="2"]{transition-delay:.14s}
+.js .rv[data-d="3"]{transition-delay:.21s}
+.js .rv[data-d="4"]{transition-delay:.28s}
+
+/* ==========================================================
+   RESPONSIVO
+   ========================================================== */
+@media (max-width:1199px){
+  .ledger{grid-template-columns:repeat(2,1fr)}
+  .ledger__cell:nth-child(3){border-left:none}
+  .ledger__cell:nth-child(1),.ledger__cell:nth-child(2){border-bottom:1px solid var(--line-dark)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:991px){
+  .nav,.hd .btn{display:none}
+  .burger{display:inline-flex}
+  .hero__top{grid-template-columns:1fr;min-height:auto}
+  .hero__figure{order:-1;aspect-ratio:1/1;margin:0 0 .75rem}
+  .hero__copy{padding-top:clamp(1.25rem,4vw,1.75rem)}
+  .hero__eyebrow br{display:inline}
+  .sobre{grid-template-columns:1fr}
+  .sobre__figure{
+    order:-1;width:calc(100% - 2.75rem);margin:0 auto var(--s-3);
+    aspect-ratio:3/4;max-height:clamp(420px,58vh,480px);
+  }
+  .principios{grid-template-columns:1fr}
+  .principio{border-left:none;border-top:1px solid var(--line-dark);padding-left:0;padding-right:0}
+  .principio:first-child{border-top:none}
+  .cta__row{grid-template-columns:1fr;min-height:auto}
+  .cta__figure{order:-1;height:auto;aspect-ratio:3/4;padding:0 0 1.2rem}
+  .ledger--v .row{flex-direction:column;align-items:flex-start;gap:.2rem}
+  .ledger--v .row span{text-align:left}
+}
+@media (max-width:767px){
+  html{scroll-padding-top:74px}
+  .band{padding-block:clamp(3.4rem,10vw,4.5rem)}
+  .btns{flex-direction:column;align-items:stretch;gap:1.2rem}
+  .btns .btn{width:100%}
+  .btns .link{align-self:flex-start}
+  .list-num__row{grid-template-columns:1fr;gap:.7rem;padding:2.6rem 0}
+  .steps{grid-template-columns:1fr;gap:var(--s-5)}
+  .steps .step{position:relative;padding-left:1.4rem;border-left:1px solid var(--line-dark)}
+  .ledger{grid-template-columns:1fr}
+  .ledger__cell{border-left:none!important;border-bottom:1px solid var(--line-dark);padding:1.1rem 0}
+  .ledger__cell:last-child{border-bottom:none}
+  .ft__brandrow{flex-direction:column;align-items:flex-start;gap:1.5rem}
+  .ra-logo img{width:86px}
+  .ft__base{flex-direction:column}
+  .marquee span{font-size:1.32rem}
+  .marquee__track{gap:2rem}
+  .marquee__set{gap:2rem}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  .js .rv,.js .rv-img{opacity:1!important;transform:none!important}
+  .marquee__track{animation:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+
+<!-- ==================== CABEÇALHO ==================== -->
+<header class="hd" id="hd">
+  <div class="shell hd__in">
+    <a class="brand" href="#inicio" aria-label="Robson Viviani, advogado — início da página">
+      <span>
+        <span class="brand__name">Robson Viviani</span>
+        <span class="brand__role">Advocacia</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#atuacao">Atuação</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <a class="btn btn--gold" href="#" data-wa>Falar com Robson</a>
+
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="panel"><i></i></button>
+  </div>
+</header>
+
+<div class="panel" id="panel" role="dialog" aria-modal="true" aria-label="Menu de navegação">
+  <div class="panel__top">
+    <span><span class="brand__name">Robson Viviani</span><span class="brand__role">Advocacia</span></span>
+    <button class="panel__x" id="panelX" type="button" aria-label="Fechar menu">&times;</button>
+  </div>
+  <nav aria-label="Navegação mobile">
+    <a href="#inicio">Início</a>
+    <a href="#atuacao">Atuação</a>
+    <a href="#atendimento">Atendimento</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <a class="btn btn--gold" href="#" data-wa>Falar com Robson</a>
+</div>
+
+<main>
+<!-- ==================== HERO ==================== -->
+<section class="hero" id="inicio">
+  <div class="hero__top">
+    <div class="hero__copy">
+      <p class="hero__eyebrow rv">Direito Criminal · Execução Penal<br> · Tribunal do Júri · Direito Cível</p>
+      <h1 class="hero__title rv" data-d="1">Atuação jurídica conduzida com experiência, confiança e responsabilidade.</h1>
+      <p class="lede hero__sub rv" data-d="2">Atuação jurídica próxima e individualizada em Direito Criminal, Tribunal do Júri, Execução Penal e Direito Cível, com mais de 10 anos de experiência profissional.</p>
+
+      <div class="btns rv" data-d="3">
+        <a class="btn btn--gold" href="#" data-wa>Falar com Robson</a>
+        <a class="link" href="#atuacao">Conhecer minha atuação</a>
+      </div>
+    </div>
+
+    <!-- FOTO 3 — corpo inteiro, fundo azul, sangrando até a borda do hero -->
+    <figure class="hero__figure rv-img">
+      <picture>
+        <source type="image/avif" srcset="foto2-480.avif 480w, foto2-720.avif 720w, foto2-960.avif 960w, foto2-1280.avif 1280w" sizes="(max-width:991px) 100vw, 46vw">
+        <source type="image/webp" srcset="foto2-480.webp 480w, foto2-720.webp 720w, foto2-960.webp 960w, foto2-1280.webp 1280w" sizes="(max-width:991px) 100vw, 46vw">
+        <img src="foto2-960.webp" alt="Robson Viviani, advogado, em retrato profissional" width="1536" height="2752" fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+  </div>
+
+  <div class="hero__ledger shell">
+    <div class="ledger">
+      <div class="ledger__cell rv"><span class="ledger__label">Atuação</span><span class="ledger__value">+10 anos</span></div>
+      <div class="ledger__cell rv" data-d="1"><span class="ledger__label">Inscrição</span><span class="ledger__value">OAB/MG 159.514</span></div>
+      <div class="ledger__cell rv" data-d="2"><span class="ledger__label">Pós-graduação</span><span class="ledger__value">Processo Penal — IPEMIG</span></div>
+      <div class="ledger__cell rv" data-d="3"><span class="ledger__label">Valores</span><span class="ledger__value" style="font-size:1rem">Honestidade · Confiança</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ATUAÇÃO ==================== -->
+<section class="band band--deep" id="atuacao">
+  <div class="col">
+    <p class="eyebrow rv">Atuação jurídica</p>
+    <h2 class="h-lg rv measure-lg" data-d="1">Atuação técnica diante das particularidades de cada situação.</h2>
+    <p class="lede rv" data-d="2" style="margin-top:var(--s-3)">Cada situação exige compreensão dos fatos, análise responsável e definição cuidadosa dos próximos passos.</p>
+
+    <div class="list-num">
+      <div class="list-num__row rv" data-d="1">
+        <span class="list-num__n">01</span>
+        <div><h3>Direito Criminal</h3><p>Atuação jurídica voltada à defesa e orientação em questões de natureza criminal, com análise individualizada de cada situação.</p></div>
+      </div>
+      <div class="list-num__row rv" data-d="2">
+        <span class="list-num__n">02</span>
+        <div><h3>Tribunal do Júri</h3><p>Atuação em demandas submetidas ao Tribunal do Júri, com suporte jurídico desenvolvido em parceria profissional.</p></div>
+      </div>
+      <div class="list-num__row rv" data-d="3">
+        <span class="list-num__n">03</span>
+        <div><h3>Execução Penal</h3><p>Atuação em questões relacionadas ao cumprimento e à execução da pena, considerando as particularidades jurídicas de cada caso.</p></div>
+      </div>
+      <div class="list-num__row rv" data-d="4">
+        <span class="list-num__n">04</span>
+        <div>
+          <h3>Direito Cível</h3>
+          <p>Atuação em demandas de natureza Cível, considerando as particularidades jurídicas de cada situação.</p>
+          <div class="civel-areas">
+            <span>Direito de Família</span><span class="dot">•</span>
+            <span>Ações Indenizatórias</span><span class="dot">•</span>
+            <span>Usucapião</span><span class="dot">•</span>
+            <span>Inventário</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== COMO FUNCIONA O ATENDIMENTO ==================== -->
+<section class="band band--ivory" id="atendimento">
+  <div class="col">
+    <p class="eyebrow eyebrow--dark rv">Atendimento</p>
+    <h2 class="h-lg rv measure-lg" data-d="1" style="color:var(--navy)">Como funciona o atendimento</h2>
+    <p class="lede rv" data-d="2" style="margin-top:var(--s-3)">Uma condução clara desde o primeiro contato.</p>
+
+    <div class="steps">
+      <div class="step rv" data-d="1"><span class="step__n">01</span><h3>Primeiro contato</h3><p>A conversa inicial permite compreender de forma geral a situação apresentada.</p></div>
+      <div class="step rv" data-d="2"><span class="step__n">02</span><h3>Compreensão da situação</h3><p>As informações disponíveis são organizadas para melhor entendimento do contexto.</p></div>
+      <div class="step rv" data-d="3"><span class="step__n">03</span><h3>Análise</h3><p>A situação é analisada de forma individualizada e responsável.</p></div>
+      <div class="step rv" data-d="4"><span class="step__n">04</span><h3>Orientação</h3><p>Com base na análise, são apresentados os próximos passos possíveis para o atendimento.</p></div>
+    </div>
+
+    <p class="aviso rv">O primeiro contato não representa contratação automática ou garantia de resultado.</p>
+  </div>
+</section>
+
+<!-- ==================== MARQUEE ==================== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <div class="marquee__set">
+      <span>Direito Criminal</span><span class="dot">•</span>
+      <span>Tribunal do Júri</span><span class="dot">•</span>
+      <span>Execução Penal</span><span class="dot">•</span>
+      <span>Direito Cível</span><span class="dot">•</span>
+      <span>Experiência</span><span class="dot">•</span>
+      <span>Confiança</span><span class="dot">•</span>
+      <span>Atendimento Humanizado</span><span class="dot">•</span>
+    </div>
+    <div class="marquee__set">
+      <span>Direito Criminal</span><span class="dot">•</span>
+      <span>Tribunal do Júri</span><span class="dot">•</span>
+      <span>Execução Penal</span><span class="dot">•</span>
+      <span>Direito Cível</span><span class="dot">•</span>
+      <span>Experiência</span><span class="dot">•</span>
+      <span>Confiança</span><span class="dot">•</span>
+      <span>Atendimento Humanizado</span><span class="dot">•</span>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SOBRE ROBSON ==================== -->
+<section class="sobre" id="sobre">
+  <div class="sobre__copy">
+    <p class="eyebrow rv">Sobre Robson</p>
+    <h2 class="h-lg rv" data-d="1">Uma trajetória construída pela identificação com a advocacia.</h2>
+
+    <p class="lede rv" data-d="2" style="margin-top:var(--s-3)">Meu interesse pelo Direito atravessa uma longa trajetória profissional. Ao longo dos anos, construí minha atuação jurídica a partir da experiência prática, do estudo e, principalmente, da identificação com a advocacia.</p>
+
+    <p class="pull rv" data-d="2">Hoje, minha atuação está voltada ao Direito Criminal, Tribunal do Júri, Execução Penal e Direito Cível.</p>
+
+    <p class="lede rv" data-d="3">Busco conduzir cada atendimento com honestidade, confiança e atenção às particularidades de cada situação — com mais de 10 anos de atuação profissional.</p>
+
+    <div class="ledger--v rv" data-d="3">
+      <div class="row"><b>Robson Viviani</b><span>Advogado</span></div>
+      <div class="row"><b>OAB/MG</b><span>159.514</span></div>
+      <div class="row"><b>Pós-graduação</b><span>Processo Penal — IPEMIG</span></div>
+      <div class="row"><b>Atuação</b><span>+10 anos</span></div>
+    </div>
+  </div>
+
+  <!-- FOTO 1 — sentado em poltrona, retrato editorial sangrando até a borda -->
+  <figure class="sobre__figure rv-img">
+    <picture>
+      <source type="image/avif" srcset="foto1-480.avif 480w, foto1-640.avif 640w, foto1-800.avif 800w, foto1-1024.avif 1024w" sizes="(max-width:767px) 88vw, (max-width:991px) 92vw, 47vw">
+      <source type="image/webp" srcset="foto1-480.webp 480w, foto1-640.webp 640w, foto1-800.webp 800w, foto1-1024.webp 1024w" sizes="(max-width:767px) 88vw, (max-width:991px) 92vw, 47vw">
+      <img src="foto1-800.webp" alt="Robson Viviani, advogado, em retrato editorial" width="1536" height="2752" loading="lazy" decoding="async">
+    </picture>
+  </figure>
+</section>
+
+<!-- ==================== PRINCÍPIOS ==================== -->
+<section class="band--deep" style="background:var(--navy-deep);color:var(--on-dark);border-top:1px solid var(--line-dark)">
+  <div class="col">
+    <div class="principios">
+      <article class="principio rv" data-d="1">
+        <span class="principio__n">I</span>
+        <h3>Honestidade</h3>
+        <p>Transparência na comunicação e na condução do atendimento.</p>
+      </article>
+      <article class="principio rv" data-d="2">
+        <span class="principio__n">II</span>
+        <h3>Confiança</h3>
+        <p>Uma relação profissional construída com responsabilidade e clareza.</p>
+      </article>
+      <article class="principio rv" data-d="3">
+        <span class="principio__n">III</span>
+        <h3>Atendimento humanizado</h3>
+        <p>Cada situação envolve pessoas, histórias e circunstâncias próprias.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CTA FINAL / CONTATO ==================== -->
+<section class="cta" id="contato" style="border-top:1px solid var(--line-dark)">
+  <div class="cta__row">
+    <div class="cta__copy">
+      <p class="eyebrow rv">Contato</p>
+      <h2 class="rv" data-d="1">Precisa de orientação jurídica?</h2>
+      <p class="lede rv" data-d="2" style="margin-top:var(--s-3)">Entre em contato diretamente com Robson para apresentar sua situação e receber informações sobre atendimento em Juiz de Fora, Santos Dumont e região.</p>
+
+      <div class="btns rv" data-d="3" style="margin-top:var(--s-3)">
+        <a class="btn btn--gold" href="#" data-wa>Falar com Robson pelo WhatsApp</a>
+      </div>
+
+      <div class="ledger--v rv" data-d="3">
+        <div class="row"><b>Robson Viviani</b><span>OAB/MG 159.514</span></div>
+        <div class="row"><b>Endereço</b><span>Rua Vitorino Braga, 470 — Juiz de Fora — MG</span></div>
+        <div class="row"><b>Área de atendimento</b><span>Juiz de Fora, Santos Dumont e região</span></div>
+      </div>
+
+      <p class="aviso aviso--dark rv">O primeiro contato não representa contratação automática ou garantia de resultado.</p>
+    </div>
+
+    <!-- FOTO 2 — corpo inteiro, já recortada (alpha), sangrando pela borda -->
+    <div class="cta__figure rv-img">
+      <picture>
+        <source type="image/avif" srcset="foto3-480.avif 480w, foto3-640.avif 640w, foto3-800.avif 800w, foto3-1024.avif 1024w" sizes="(max-width:991px) 100vw, 38vw">
+        <source type="image/webp" srcset="foto3-480.webp 480w, foto3-640.webp 640w, foto3-800.webp 800w, foto3-1024.webp 1024w" sizes="(max-width:991px) 100vw, 38vw">
+        <img src="foto3-800.webp" alt="Robson Viviani, advogado, em retrato de corpo inteiro" width="1536" height="2752" loading="lazy" decoding="async">
+      </picture>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ==================== RODAPÉ ==================== -->
+<footer class="ft">
+  <div class="shell ft__ledger">
+    <div class="ft__brandrow">
+      <div class="ft__brand">
+        <span><span class="brand__name">Robson Viviani</span><span class="brand__role" style="margin-top:.15rem">Advocacia</span></span>
+      </div>
+      <span class="ra-logo">
+        <img src="logotipo.webp" alt="RA Advogados Associados" width="220" height="193" loading="lazy" decoding="async">
+      </span>
+    </div>
+
+    <div class="ledger">
+      <div class="ledger__cell" style="padding-left:0"><span class="ledger__label">WhatsApp</span><span class="ledger__value" style="font-size:1rem"><a href="#" data-wa style="text-decoration:none;color:inherit">(32) 98867-6144</a></span></div>
+      <div class="ledger__cell"><span class="ledger__label">Inscrição</span><span class="ledger__value" style="font-size:1rem">OAB/MG 159.514</span></div>
+      <div class="ledger__cell"><span class="ledger__label">Endereço</span><span class="ledger__value" style="font-size:1rem">Rua Vitorino Braga, 470</span></div>
+      <div class="ledger__cell"><span class="ledger__label">Cidade</span><span class="ledger__value" style="font-size:1rem">Juiz de Fora — MG</span></div>
+    </div>
+
+    <p style="margin:.9rem 0 0;font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-3)">Atendimento &middot; Juiz de Fora &middot; Santos Dumont &middot; Região</p>
+  </div>
+
+  <div class="shell ft__base">
+    <span>&copy; <span id="yr">2026</span> Robson Viviani. Todos os direitos reservados. · Desenvolvido por <a href="https://nettinexe.github.io/nettin.dev/" target="_blank" rel="noopener">nettin.dev</a></span>
+    <a href="#" data-privacy>Política de Privacidade</a>
+  </div>
+</footer>
+
+<!-- Dados estruturados: Person + Attorney. RA Advogados Associados citado apenas como
+     assinatura profissional (memberOf), sem caracterizar sociedade formal. -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":["Person","Attorney"],
+  "name":"Robson Viviani",
+  "jobTitle":"Advogado",
+  "telephone":"+55 32 98867-6144",
+  "identifier":"OAB/MG 159.514",
+  "knowsAbout":["Direito Criminal","Tribunal do Júri","Execução Penal","Direito Cível","Direito de Família","Ações Indenizatórias","Usucapião","Inventário"],
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Rua Vitorino Braga, 470",
+    "addressLocality":"Juiz de Fora",
+    "addressRegion":"MG",
+    "addressCountry":"BR"
+  },
+  "memberOf":{
+    "@type":"Organization",
+    "name":"RA Advogados Associados"
+  },
+  "areaServed":[
+    {"@type":"City","name":"Juiz de Fora"},
+    {"@type":"City","name":"Santos Dumont"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ==== Configuração editável ====
+     robsonWhatsapp: número profissional (DDI + DDD + número, apenas dígitos). */
+  const robsonWhatsapp = "5532988676144";
+  const waLink = (msg) => "https://wa.me/" + robsonWhatsapp + "?text=" + encodeURIComponent(msg);
+  const waMessage = "Olá, Dr. Robson. Encontrei seu contato através da sua página profissional e gostaria de receber informações sobre atendimento jurídico.";
+
+  document.querySelectorAll('[data-wa]').forEach(el => {
+    el.href = waLink(waMessage); el.target = "_blank"; el.rel = "noopener";
+  });
+  document.querySelectorAll('[data-privacy]').forEach(el => {
+    el.setAttribute('aria-disabled','true');
+  });
+
+  const yr = document.getElementById('yr');
+  if (yr) yr.textContent = new Date().getFullYear();
+
+  /* ---- Cabeçalho ganha fundo após a rolagem ---- */
+  const hd = document.getElementById('hd');
+  const onScroll = () => hd.classList.toggle('solid', window.scrollY > 60);
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  /* ---- Menu mobile ---- */
+  const burger = document.getElementById('burger');
+  const panel  = document.getElementById('panel');
+  const panelX = document.getElementById('panelX');
+  const setPanel = (open) => {
+    // grava todas as mudanças de estilo/layout primeiro; o focus() é adiado para o
+    // próximo frame porque, chamado no mesmo turno de várias escritas de DOM,
+    // força um reflow síncrono (era o reflow apontado no relatório de performance).
+    panel.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+    requestAnimationFrame(() => (open ? panelX : burger).focus());
+  };
+  burger.addEventListener('click', () => setPanel(true));
+  panelX.addEventListener('click', () => setPanel(false));
+  panel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setPanel(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && panel.classList.contains('open')) setPanel(false); });
+
+  /* ---- Animações de entrada ---- */
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const items = document.querySelectorAll('.rv, .rv-img');
+  if (reduced || !('IntersectionObserver' in window)) {
+    items.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:.12, rootMargin:'0px 0px -8% 0px'});
+    items.forEach(el => io.observe(el));
+  }
+})();
+</script>
+</body>
+</html>
