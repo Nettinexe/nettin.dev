@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>.base | Precificação, contratos e orçamento para arquitetos iniciantes</title>
+<meta name="description" content="Aprenda a cobrar pelo seu projeto com segurança. Documentos, planilha de precificação, aulas e consultoria com a Nina para arquitetos recém-formados. A partir de R$ 47.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#F4EFE8">
+
+<!-- Open Graph: prévia do link no WhatsApp/Instagram.
+     TODO: trocar og:image por URL absoluta quando o domínio definitivo existir (ex.: https://DOMINIO/assets/og-base.jpg). -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content=".base | Você aprendeu a projetar. Agora aprenda a cobrar.">
+<meta property="og:description" content="Documentos, planilha de precificação e consultoria para arquitetos que estão começando.">
+<meta property="og:image" content="assets/og-base.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='10' cy='50' r='5' fill='%23EAC3B8'/%3E%3Ccircle cx='22' cy='42' r='5' fill='%23D99A8B'/%3E%3Ccircle cx='34' cy='34' r='5' fill='%23C7705F'/%3E%3Ccircle cx='46' cy='26' r='5' fill='%23A9483A'/%3E%3Ccircle cx='58' cy='20' r='5' fill='%237FA58A'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- ===== Mensuração =====
+     Ponto de integração. NÃO há IDs aqui: cole os códigos oficiais quando a cliente enviar.
+     • Meta Pixel (ID: ________): colar o snippet base do Pixel aqui.
+     • Google Analytics 4 / GTM (ID: ________): colar o snippet aqui.
+     Os eventos da página já são enviados para window.dataLayer e, se existir, para fbq/gtag (ver script no fim). -->
+
+<style>
+:root{
+  --bg:#F4EFE8;          /* creme */
+  --surface:#FFFFFF;
+  --blush:#E8C9C0;       /* salmão claro da marca */
+  --blush-deep:#DDAFA2;
+  --primary:#A9483A;     /* terracota (botões e destaques) */
+  --primary-dark:#8C3A2E;
+  --sage:#7FA58A;        /* verde-sálvia (uso decorativo / textos grandes) */
+  --sage-dark:#4C7558;   /* verde para texto pequeno (contraste AA) */
+  --text:#3A302D;
+  --text-soft:#5E524E;
+  --line:#E3D8CF;
+  --radius:18px;
+  --radius-sm:12px;
+  --shadow:0 10px 30px -18px rgba(90,40,30,.35);
+  --wrap:1140px;
+  --s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2.5rem;--s5:4rem;--s6:clamp(4rem,9vw,7rem);
+  --fs-h1:clamp(2rem,1.3rem + 3.2vw,3.5rem);
+  --fs-h2:clamp(1.6rem,1.2rem + 1.8vw,2.5rem);
+  --fs-h3:clamp(1.15rem,1.05rem + .4vw,1.35rem);
+  --fs-body:clamp(1rem,.97rem + .15vw,1.08rem);
+  --font:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:var(--font);font-size:var(--fs-body);line-height:1.6;color:var(--text);background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary)}
+h1,h2,h3{font-weight:800;line-height:1.15;letter-spacing:-.015em;color:var(--text);margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 clamp(1.1rem,4vw,2rem)}
+.sec{padding:var(--s6) 0}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-dark);margin-bottom:var(--s2)}
+.lead-p{color:var(--text-soft);font-size:clamp(1.05rem,1rem + .3vw,1.2rem);max-width:60ch}
+.dot-b{color:var(--sage-dark)}
+:focus-visible{outline:3px solid var(--primary);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;z-index:100;background:#fff;padding:.5rem 1rem}
+
+/* Botões */
+.btn-p,.btn-s{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:.85rem 1.6rem;border-radius:999px;font-weight:800;font-size:1rem;text-decoration:none;transition:background .2s,transform .2s,box-shadow .2s;border:2px solid transparent;cursor:pointer;text-align:center}
+.btn-p{background:var(--primary);color:#fff;box-shadow:0 12px 24px -12px rgba(169,72,58,.8)}
+.btn-p:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px)}
+.btn-s{background:transparent;color:var(--text);border-color:var(--text)}
+.btn-s:hover{background:var(--text);color:#fff}
+.btn-s svg{flex:none}
+
+/* Logo */
+.logo{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;color:var(--text);font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
+.logo svg{width:44px;height:28px}
+
+/* Cabeçalho */
+.hd{position:sticky;top:0;z-index:50;background:rgba(244,239,232,.92);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid transparent;transition:border-color .2s}
+.hd.is-scrolled{border-color:var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.hd .btn-p{min-height:44px;padding:.55rem 1.2rem;font-size:.95rem}
+
+/* Hero */
+.hero{position:relative;padding:clamp(2rem,5vw,4.5rem) 0 var(--s5);overflow:hidden}
+.hero__grid{display:grid;gap:var(--s4);align-items:center}
+.hero h1 .hl{color:var(--primary)}
+.hero h1 .hl-g{color:var(--sage-dark)}
+.hero__sub{margin:var(--s3) 0 var(--s4)}
+.hero__ctas{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero__note{margin-top:var(--s3);font-size:.92rem;color:var(--text-soft);display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+.hero__note span{display:inline-flex;align-items:center;gap:.4rem}
+.hero__note svg{color:var(--sage-dark)}
+.hero__media{position:relative;justify-self:center;width:min(100%,440px)}
+.hero__arch{position:absolute;inset:8% -12% -6% -12%;background:var(--blush);border-radius:999px 999px 0 0;z-index:0}
+.hero__arch::after{content:"";position:absolute;inset:0;border-radius:inherit;opacity:.35;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='70'%3E%3Ctext x='0' y='56' font-family='Nunito,Arial' font-weight='800' font-size='64' fill='none' stroke='%23ffffff' stroke-width='1.4'%3E.BASE%3C/text%3E%3C/svg%3E");background-size:180px auto}
+.hero__media img{position:relative;z-index:1;border-radius:999px 999px var(--radius) var(--radius);width:100%}
+.hero__badge{position:absolute;z-index:2;left:-6%;bottom:9%;background:#fff;border-radius:var(--radius-sm);padding:.75rem 1rem;box-shadow:var(--shadow);font-size:.88rem;line-height:1.35;max-width:220px}
+.hero__badge strong{display:block;color:var(--primary)}
+
+/* Para quem é */
+.pain__grid{display:grid;gap:var(--s2);margin-top:var(--s4);grid-template-columns:1fr}
+.pain__item{display:flex;gap:.9rem;align-items:flex-start;padding:1.15rem 1.25rem;border-left:4px solid var(--primary);background:var(--surface);border-radius:0 var(--radius-sm) var(--radius-sm) 0}
+.pain__item svg{flex:none;color:var(--primary);margin-top:.2rem}
+.quote{margin-top:var(--s5);display:grid;gap:var(--s3);padding:clamp(1.6rem,4vw,3rem);background:var(--blush);border-radius:var(--radius)}
+.quote p{margin:0;font-size:clamp(1.08rem,1rem + .5vw,1.35rem);font-weight:600;line-height:1.5}
+.quote .mark{font-size:4.5rem;line-height:.6;color:var(--sage);font-weight:800;height:2rem}
+.quote small{font-weight:700;color:var(--text-soft)}
+
+/* O que é + como funciona */
+.what{background:var(--surface)}
+.what__grid{display:grid;gap:var(--s4);align-items:start}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:var(--s3);counter-reset:s}
+.steps li{position:relative;padding-left:3.6rem;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--bg);border:2px solid var(--sage);color:var(--sage-dark);font-weight:800;display:grid;place-items:center}
+.steps h3{font-size:var(--fs-h3);margin-bottom:.25rem}
+.steps p{margin:0;color:var(--text-soft)}
+.learn{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:var(--s3);padding:0;list-style:none}
+.learn li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;font-size:.92rem;font-weight:700}
+
+/* Planos */
+.plans__head{text-align:center;max-width:680px;margin:0 auto var(--s4)}
+.plans__head .lead-p{margin:var(--s2) auto 0}
+.plans__grid{display:grid;gap:var(--s3);align-items:stretch}
+.plan{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:var(--s4) clamp(1.3rem,3vw,2rem)}
+.plan h3{font-size:1.4rem}
+.plan__desc{color:var(--text-soft);margin:.6rem 0 var(--s3);font-size:.98rem}
+.plan ul{list-style:none;padding:0;margin:0 0 var(--s3);display:grid;gap:.55rem;font-size:.97rem}
+.plan li{display:flex;gap:.6rem;align-items:flex-start}
+.plan li svg{flex:none;color:var(--sage-dark);margin-top:.25rem}
+.plan li.bonus{color:var(--text-soft);font-style:italic}
+.plan__price{margin-top:auto;padding-top:var(--s3);border-top:1px dashed var(--line);display:flex;align-items:baseline;gap:.3rem;color:var(--primary);font-weight:800}
+.plan__price .cur{font-size:1.1rem}
+.plan__price .val{font-size:clamp(2.6rem,2rem + 2vw,3.4rem);line-height:1;letter-spacing:-.03em}
+.plan__price .cts{font-size:1.2rem}
+.plan__pay{font-size:.85rem;color:var(--text-soft);margin:.3rem 0 var(--s3)}
+.plan .btn-p,.plan .btn-s{width:100%}
+.plan--feat{border:2px solid var(--primary);box-shadow:var(--shadow)}
+.plan__tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--primary);color:#fff;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.35rem .9rem;border-radius:999px;white-space:nowrap}
+.plans__assure{display:grid;gap:var(--s2);margin-top:var(--s4);padding:var(--s3);border-radius:var(--radius);background:var(--surface);border:1px solid var(--line)}
+.plans__assure div{display:flex;gap:.8rem;align-items:flex-start;font-size:.95rem}
+.plans__assure svg{flex:none;color:var(--sage-dark);margin-top:.15rem}
+.plans__assure strong{display:block}
+
+/* Depoimentos */
+.testi{background:var(--blush)}
+.testi h2{text-align:center;margin-bottom:var(--s4)}
+.testi__grid{display:grid;gap:var(--s3)}
+.testi figure{margin:0;background:var(--surface);border-radius:var(--radius);padding:var(--s4) var(--s3) var(--s3);display:flex;flex-direction:column;position:relative}
+.testi figure::before{content:"\201C";position:absolute;top:.4rem;left:1.3rem;font-size:3.6rem;font-weight:800;color:var(--sage);line-height:1}
+.testi blockquote{margin:0 0 var(--s3);font-size:1rem;color:var(--text)}
+.testi figcaption{margin-top:auto;font-weight:800}
+.testi figcaption span{display:block;font-weight:600;font-size:.88rem;color:var(--text-soft)}
+
+/* Sobre */
+.about__grid{display:grid;gap:var(--s4);align-items:center}
+.about__img{border-radius:var(--radius);overflow:hidden;max-width:420px;justify-self:center;border:8px solid #fff;box-shadow:var(--shadow)}
+.about p{color:var(--text-soft)}
+.creds{list-style:none;padding:0;margin:var(--s3) 0;display:grid;gap:.5rem}
+.creds li{display:flex;gap:.6rem;font-weight:700}
+.creds svg{flex:none;color:var(--primary);margin-top:.25rem}
+
+/* FAQ */
+.faq{background:var(--surface)}
+.faq__grid{display:grid;gap:var(--s4)}
+.accordion{--bs-accordion-bg:transparent;--bs-accordion-border-color:var(--line);--bs-accordion-border-radius:0;--bs-accordion-inner-border-radius:0;--bs-accordion-btn-focus-box-shadow:none;--bs-accordion-active-bg:transparent;--bs-accordion-active-color:var(--primary);--bs-accordion-btn-padding-x:0;--bs-accordion-btn-padding-y:1.1rem;--bs-accordion-body-padding-x:0;--bs-accordion-body-padding-y:0;--bs-accordion-color:var(--text)}
+.accordion-item{border-left:0;border-right:0;border-top:0}
+.accordion-item:first-of-type{border-top:1px solid var(--line)}
+.accordion-button{font-family:var(--font);font-weight:800;font-size:1.05rem;color:var(--text);box-shadow:none!important}
+.accordion-button:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
+.accordion-body{color:var(--text-soft);padding-bottom:1.2rem;max-width:68ch}
+
+/* Conversão final */
+.final{background:var(--text);color:#F4EFE8}
+.final h2{color:#fff}
+.final .lead-p{color:#E3D8CF}
+.final__grid{display:grid;gap:var(--s4);align-items:start}
+.final__alt{margin-top:var(--s3);display:grid;gap:.8rem;justify-items:start}
+.final .btn-s{color:#fff;border-color:#fff}
+.final .btn-s:hover{background:#fff;color:var(--text)}
+.final .btn-p{background:var(--blush);color:var(--text);box-shadow:none}
+.final .btn-p:hover{background:#fff;color:var(--text)}
+.form{background:var(--surface);color:var(--text);border-radius:var(--radius);padding:clamp(1.4rem,3vw,2.2rem);display:grid;gap:1rem}
+.form h3{font-size:1.25rem}
+.form p.hint{margin:-.4rem 0 0;font-size:.92rem;color:var(--text-soft)}
+.field label{display:block;font-weight:800;font-size:.95rem;margin-bottom:.35rem}
+.field label small{font-weight:600;color:var(--text-soft)}
+.field input,.field select{width:100%;min-height:50px;padding:.7rem .9rem;font:inherit;color:var(--text);background:var(--bg);border:1.5px solid var(--line);border-radius:var(--radius-sm)}
+.field input:focus,.field select:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(169,72,58,.18)}
+.field .err{display:none;color:#A1261A;font-size:.86rem;font-weight:700;margin-top:.3rem}
+.field.invalid input,.field.invalid select{border-color:#A1261A}
+.field.invalid .err{display:block}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.form .btn-p{width:100%;background:var(--primary);color:#fff}
+.form .btn-p:hover{background:var(--primary-dark);color:#fff}
+.form .btn-p[disabled]{opacity:.65;cursor:wait;transform:none}
+.form__status{font-size:.95rem;font-weight:700;min-height:1.2em;margin:0}
+.form__status.ok{color:var(--sage-dark)}
+.form__status.bad{color:#A1261A}
+.form__legal{font-size:.82rem;color:var(--text-soft);margin:0}
+.demo-flag{font-size:.8rem;background:#FFF4D6;border:1px dashed #C9A23A;color:#6B5310;padding:.5rem .7rem;border-radius:8px}
+
+/* Rodapé */
+.ft{background:#2C2523;color:#D9CEC6;padding:var(--s4) 0 var(--s3);font-size:.93rem}
+.ft__top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--s3);padding-bottom:var(--s3);border-bottom:1px solid rgba(255,255,255,.12)}
+.ft .logo{color:#fff}
+.ft__links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;list-style:none;margin:0;padding:0}
+.ft a{color:#F2D7CF;text-decoration:none;display:inline-block;padding:.35rem 0}
+.ft a:hover{text-decoration:underline}
+.ft__base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;padding-top:var(--s3);font-size:.85rem}
+
+/* Barra fixa de CTA no mobile */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(244,239,232,.96);border-top:1px solid var(--line);display:flex;gap:.6rem;transform:translateY(110%);transition:transform .25s}
+.mbar.show{transform:none}
+.mbar .btn-p{flex:1;min-height:48px}
+.mbar .btn-s{min-height:48px;padding:.6rem .9rem}
+
+/* Animação de entrada */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+
+/* Breakpoints */
+@media (min-width:640px){
+  .pain__grid{grid-template-columns:1fr 1fr}
+  .testi__grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:768px){
+  .mbar{display:none}
+  .quote{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  .hero__grid{grid-template-columns:1.1fr .9fr}
+  .hero__media{justify-self:end}
+  .what__grid{grid-template-columns:1fr 1fr;gap:var(--s5)}
+  .plans__grid{grid-template-columns:repeat(3,1fr)}
+  .plan--feat{transform:translateY(-12px)}
+  .plans__assure{grid-template-columns:repeat(3,1fr)}
+  .about__grid{grid-template-columns:.85fr 1.15fr;gap:var(--s5)}
+  .faq__grid{grid-template-columns:.8fr 1.2fr;gap:var(--s5)}
+  .final__grid{grid-template-columns:1fr 1fr;gap:var(--s5)}
+}
+@media (max-width:899px){
+  .hero__badge{left:0}
+  body{padding-bottom:72px}
+}
+@media (min-width:768px){body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .btn-p,.btn-s,.mbar{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Ícones SVG reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1 0-.2-.1-.4-.2z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm-1 5h2v6h-2zm0 7.5h2v2h-2z" fill="currentColor"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.4-3 8.4-7 10-4-1.6-7-5.6-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M4 17l6-6 4 4 6-7M14 8h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9zm4 2.3V16c2 2 10 2 12 0v-4.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="logo-dots" viewBox="0 0 70 44"><circle cx="6" cy="38" r="4.2" fill="#EAC3B8"/><circle cx="17" cy="32" r="4.2" fill="#D99A8B"/><circle cx="28" cy="26" r="4.2" fill="#C7705F"/><circle cx="39" cy="20" r="4.2" fill="#A9483A"/><circle cx="51" cy="14" r="4.2" fill="#7FA58A"/><circle cx="63" cy="14" r="4.2" fill="#9DBBA6"/></symbol>
+</svg>
+
+<!-- ===== Cabeçalho ===== -->
+<header class="hd" id="topo">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label=".base, voltar ao início"><svg aria-hidden="true"><use href="#logo-dots"/></svg>.base</a>
+    <a class="btn-p" href="#planos" data-event="primary_cta_click" data-cta="header">Ver planos</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ===== Hero ===== -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero__grid">
+    <div>
+      <span class="eyebrow">Precificação para arquitetos iniciantes</span>
+      <h1 id="h1"><span class="hl">Você aprendeu a projetar.</span> Mas ninguém te ensinou a <span class="hl-g">base</span> para cobrar.</h1>
+      <p class="lead-p hero__sub">Acabou de se formar e trava na hora de dizer o valor do seu trabalho? Você não está sozinha e o problema não é você. A .base te entrega os documentos, a planilha e o método para montar seu primeiro orçamento com segurança.</p>
+      <div class="hero__ctas">
+        <a class="btn-p" href="#planos" data-event="primary_cta_click" data-cta="hero">Quero cobrar com segurança</a>
+        <a class="btn-s js-wa" href="#" data-wa="duvida" data-event="whatsapp_click" data-cta="hero">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg>Tirar dúvida no WhatsApp</a>
+      </div>
+      <p class="hero__note">
+        <span><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>A partir de R$ 47</span>
+        <span><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Acesso enviado por e-mail</span>
+        <span><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Serve para cidade pequena ou grande</span>
+      </p>
+    </div>
+    <div class="hero__media">
+      <div class="hero__arch" aria-hidden="true"></div>
+      <img src="assets/nina-hero.webp" width="720" height="880" alt="Nina, arquiteta e urbanista, criadora da .base, sorrindo" fetchpriority="high">
+      <p class="hero__badge"><strong>Nina, criadora da .base</strong>Arquiteta, mestre pela UFV e 6 anos de experiência</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Problema: para quem é ===== -->
+<section class="sec" aria-labelledby="h-pain">
+  <div class="wrap">
+    <span class="eyebrow">Para quem é</span>
+    <h2 id="h-pain" class="rv">A <span class="dot-b">.base</span> é para você se...</h2>
+    <div class="pain__grid">
+      <div class="pain__item rv"><svg width="22" height="22" aria-hidden="true"><use href="#i-x"/></svg><p class="m-0">Tem medo de cobrar muito e perder o cliente, ou de cobrar pouco e trabalhar de graça.</p></div>
+      <div class="pain__item rv"><svg width="22" height="22" aria-hidden="true"><use href="#i-x"/></svg><p class="m-0">Não sabe calcular quanto vale a sua hora de trabalho.</p></div>
+      <div class="pain__item rv"><svg width="22" height="22" aria-hidden="true"><use href="#i-x"/></svg><p class="m-0">Sabe fazer um projeto incrível, mas na hora de cobrar bate aquela insegurança.</p></div>
+      <div class="pain__item rv"><svg width="22" height="22" aria-hidden="true"><use href="#i-x"/></svg><p class="m-0">Sente que pode estar desvalorizando o próprio trabalho sem perceber.</p></div>
+      <div class="pain__item rv"><svg width="22" height="22" aria-hidden="true"><use href="#i-x"/></svg><p class="m-0">Nunca viu um orçamento real sendo montado na prática.</p></div>
+      <div class="pain__item rv"><svg width="22" height="22" aria-hidden="true"><use href="#i-x"/></svg><p class="m-0">Ainda está na faculdade e quer se preparar antes de se formar.</p></div>
+    </div>
+
+    <!-- TODO (confirmar com a Nina): quantas pessoas responderam a pesquisa? "X de Y arquitetos" passa mais credibilidade do que "100%". -->
+    <div class="quote rv">
+      <div>
+        <div class="mark" aria-hidden="true">&ldquo;</div>
+        <p>Eu sei exatamente como é isso. A faculdade me preparou para projetar, mas quando chegou a hora de cobrar, eu estava completamente perdida.</p>
+      </div>
+      <div>
+        <p>E não é culpa sua. Pesquisei com arquitetos recém-formados: <strong>100% não sabiam dizer quanto vale a sua hora de trabalho</strong> e 100% disseram que a faculdade não os preparou para precificar.</p>
+        <small>Nina, criadora da .base</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Solução: o que é + como funciona ===== -->
+<section class="sec what" aria-labelledby="h-what">
+  <div class="wrap what__grid">
+    <div class="rv">
+      <span class="eyebrow">O que é a .base</span>
+      <h2 id="h-what">O que a faculdade não ensinou, num método testado na prática</h2>
+      <p class="lead-p mt-3">A formação em arquitetura é excelente para ensinar a projetar e quase silenciosa sobre como viver da profissão. A .base existe para preencher esse espaço.</p>
+      <ul class="learn" aria-label="O que você aprende">
+        <li>Precificar com segurança</li>
+        <li>Estimar o tempo do projeto</li>
+        <li>Conduzir a reunião de venda</li>
+        <li>Formalizar contratos</li>
+        <li>Entregar com profissionalismo</li>
+      </ul>
+    </div>
+    <div class="rv">
+      <ol class="steps">
+        <li><h3>Escolha a sua base</h3><p>Documentos, precificação ou o pacote completo com consultoria. Dá para começar pequeno e fazer upgrade depois.</p></li>
+        <li><h3>Receba o acesso por e-mail</h3><p>Após a confirmação do pagamento, chega um link para acessar a plataforma com os materiais.</p></li>
+        <li><h3>Monte seu primeiro orçamento</h3><p>Use a planilha e os modelos adaptando os valores à realidade da sua cidade, e atenda seu cliente com segurança.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Planos ===== -->
+<section class="sec" id="planos" aria-labelledby="h-plans">
+  <div class="wrap">
+    <div class="plans__head rv">
+      <span class="eyebrow">Planos</span>
+      <h2 id="h-plans">A base do seu escritório começa aqui</h2>
+      <p class="lead-p">Comece pelo que você mais precisa agora. Se quiser evoluir para um pacote mais completo, o valor já pago é descontado.</p>
+    </div>
+
+    <div class="plans__grid">
+      <!-- .base documentos -->
+      <article class="plan rv" aria-labelledby="p1">
+        <h3 id="p1">.base documentos</h3>
+        <p class="plan__desc">Os documentos essenciais para atender seu primeiro cliente com segurança.</p>
+        <ul>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Proposta de orçamento</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Contrato e distrato</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Briefing de projeto</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Termo de entrega das fases do projeto</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Termo de encerramento de contrato</li>
+          <li class="bonus"><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Bônus: Manual do levantamento técnico</li>
+        </ul>
+        <p class="plan__price" aria-label="R$ 47,00"><span class="cur">R$</span><span class="val">47</span><span class="cts">,00</span></p>
+        <p class="plan__pay">Pagamento único</p>
+        <a class="btn-s js-checkout" href="https://pay.kiwify.com.br/HbUnLnU" data-event="begin_checkout" data-plan="documentos" data-value="47" rel="noopener">Quero os documentos</a>
+      </article>
+
+      <!-- .base precificação -->
+      <article class="plan rv" aria-labelledby="p2">
+        <h3 id="p2">.base precificação</h3>
+        <p class="plan__desc">Para saber quanto cobrar e quanto tempo o projeto vai tomar.</p>
+        <ul>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Planilha de precificação</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Aulas explicativas</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Cálculo de orçamento e tempo de trabalho</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Acompanhamento de cada etapa do projeto</li>
+          <li class="bonus"><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Bônus: Manual do levantamento técnico</li>
+        </ul>
+        <p class="plan__price" aria-label="R$ 157,00"><span class="cur">R$</span><span class="val">157</span><span class="cts">,00</span></p>
+        <p class="plan__pay">Pagamento único</p>
+        <a class="btn-s js-checkout" href="https://pay.kiwify.com.br/eiHrPyo" data-event="begin_checkout" data-plan="precificacao" data-value="157" rel="noopener">Quero a precificação</a>
+      </article>
+      <!-- .base consultoria (destaque) -->
+      <article class="plan plan--feat rv" aria-labelledby="p3">
+        <span class="plan__tag">Mais completo</span>
+        <h3 id="p3">.base consultoria</h3>
+        <p class="plan__desc">Tudo da .base e um encontro on-line comigo para montarmos juntas o seu primeiro orçamento.</p>
+        <ul>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Todos os documentos da .base documentos</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Planilha de precificação + aulas</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span><strong>1 consultoria on-line com a Nina</strong>, agendada em até 15 dias</span></li>
+          <li class="bonus"><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Bônus: Manual do levantamento técnico</li>
+          <li class="bonus"><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg>Bônus: Legendas CAD e Blocos CAD</li>
+        </ul>
+        <p class="plan__price" aria-label="R$ 527,00"><span class="cur">R$</span><span class="val">527</span><span class="cts">,00</span></p>
+        <p class="plan__pay">Contratação pelo WhatsApp</p>
+        <a class="btn-p js-wa" href="#" data-wa="consultoria" data-event="whatsapp_click" data-plan="consultoria" data-value="527">Quero a consultoria</a>
+      </article>
+
+    </div>
+
+    <!-- TODO (confirmar com a Nina): texto do arrependimento/garantia. O direito de 7 dias vale por lei
+         (CDC, art. 49) para compras on-line; se ela oferecer garantia própria maior, trocar aqui. -->
+    <div class="plans__assure rv">
+      <div><svg width="24" height="24" aria-hidden="true"><use href="#i-shield"/></svg><p class="m-0"><strong>7 dias para desistir</strong>Compra on-line com direito de arrependimento garantido pelo Código de Defesa do Consumidor.</p></div>
+      <div><svg width="24" height="24" aria-hidden="true"><use href="#i-mail"/></svg><p class="m-0"><strong>Acesso por e-mail</strong>Após a confirmação do pagamento, você recebe o link da plataforma.</p></div>
+      <div><svg width="24" height="24" aria-hidden="true"><use href="#i-up"/></svg><p class="m-0"><strong>Upgrade com desconto</strong>Começou por um plano? O valor pago é descontado no pacote maior.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Prova social =====
+     TODO (confirmar com a Nina): no site atual, a ordem nome/texto dos depoimentos é ambígua.
+     Aqui segue a ordem visual do site (Julia, Lívia, Marcela). Confirmar quem disse o quê antes de publicar. -->
+<section class="sec testi" aria-labelledby="h-testi">
+  <div class="wrap">
+    <h2 id="h-testi" class="rv">Quem conhece a <span class="dot-b">.base</span> conta</h2>
+    <div class="testi__grid">
+      <figure class="rv">
+        <blockquote>Utilizei a tabela de orçamentos da Nina e ela foi essencial para trazer clareza, segurança e organização em todas as etapas financeiras do projeto. Ficou muito mais fácil detalhar os valores e entender como seriam distribuídos ao longo do processo.</blockquote>
+        <figcaption>Julia Matias<span>Arquiteta e Urbanista</span></figcaption>
+      </figure>
+      <figure class="rv">
+        <blockquote>A aula sobre a utilização da tabela foi extremamente detalhada, e a possibilidade de conversar sobre precificação trouxe muito mais clareza para meus orçamentos futuros. Já consegui identificar pontos de melhoria nos orçamentos que envio aos meus clientes.</blockquote>
+        <figcaption>Lívia Cunha<span>Arquiteta e Urbanista</span></figcaption>
+      </figure>
+      <figure class="rv">
+        <blockquote>A tabela é muito boa. Me ajudou bastante no início, principalmente na parte de precificação, que costuma ser mais difícil quando estamos começando. É uma ferramenta muito útil.</blockquote>
+        <figcaption>Marcela Sales<span>Arquiteta e Urbanista</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Sobre ===== -->
+<section class="sec about" aria-labelledby="h-about">
+  <div class="wrap about__grid">
+    <img class="about__img rv" src="assets/nina-sobre.webp" width="640" height="800" alt="Nina sentada em seu escritório" loading="lazy" decoding="async">
+    <div class="rv">
+      <span class="eyebrow">Quem está por trás da .base</span>
+      <h2 id="h-about">Eu criei o método que queria ter tido quando me formei</h2>
+      <ul class="creds">
+        <li><svg width="18" height="18" aria-hidden="true"><use href="#i-cap"/></svg>Arquiteta e urbanista pela Uniacademia (Juiz de Fora)</li>
+        <li><svg width="18" height="18" aria-hidden="true"><use href="#i-cap"/></svg>Mestre em Arquitetura e Urbanismo pela UFV, doutoranda na mesma instituição</li>
+        <li><svg width="18" height="18" aria-hidden="true"><use href="#i-cap"/></svg>6 anos de experiência profissional</li>
+      </ul>
+      <p>Quando me formei, procurei referências sobre como cobrar pelo meu trabalho e não encontrei nada feito para quem estava começando. Tudo era genérico, técnico ou distante demais da vida real de um recém-formado.</p>
+      <p>Anos depois, já dando aula na pós-graduação, vi o mesmo medo nos alunos. Então montei, usei e aprimorei o meu próprio método de precificação, testado na prática e pensado para quem está dando os primeiros passos. Hoje ele tem nome: <strong>.base</strong>, a base que você precisa para começar.</p>
+      <a class="btn-p mt-2" href="#planos" data-event="primary_cta_click" data-cta="sobre">Escolher o meu plano</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="sec faq" aria-labelledby="h-faq">
+  <div class="wrap faq__grid">
+    <div class="rv">
+      <span class="eyebrow">Dúvidas</span>
+      <h2 id="h-faq">Perguntas frequentes</h2>
+      <p class="lead-p mt-3">Não achou sua resposta? Me chama no WhatsApp.</p>
+      <a class="btn-s js-wa mt-2" href="#" data-wa="duvida" data-event="whatsapp_click" data-cta="faq"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg>Falar com a Nina</a>
+    </div>
+    <div class="accordion rv" id="faqAcc">
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="false" aria-controls="q1">Qual a diferença entre as três bases?</button></h3>
+        <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">A .base documentos é o ponto de entrada, com os documentos essenciais para seus primeiros projetos. A .base precificação traz a planilha para calcular orçamento, tempo e acompanhar o projeto, com aulas explicativas. A .base consultoria é o pacote completo: documentos, planilha, aulas, arquivos CAD e um encontro on-line comigo para tirar suas dúvidas e montarmos juntas o seu primeiro orçamento.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false" aria-controls="q2">A planilha de precificação é difícil de usar?</button></h3>
+        <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Não. Ela foi criada para ser simples e intuitiva, você não precisa ser expert em Excel. Na .base consultoria você ainda tem um encontro comigo para aprender a usar na prática.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3" aria-expanded="false" aria-controls="q3">Preciso já estar formada para comprar?</button></h3>
+        <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Não necessariamente. Se você está no final da faculdade e quer se preparar antes de atender o primeiro cliente, esse é o momento ideal.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4" aria-expanded="false" aria-controls="q4">E se eu nunca tiver atendido um cliente?</button></h3>
+        <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Melhor ainda. Construir essa base antes do primeiro cliente é o cenário ideal: você já começa com organização e segurança para cobrar.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5" aria-expanded="false" aria-controls="q5">Funciona para quem mora em cidade pequena?</button></h3>
+        <div id="q5" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Sim. A ferramenta de precificação aborda justamente como adaptar os valores ao mercado local, porque os preços variam muito entre cidades de pequeno e grande porte.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q6" aria-expanded="false" aria-controls="q6">Posso comprar um plano agora e fazer upgrade depois?</button></h3>
+        <div id="q6" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Sim! Se você começar com uma base e quiser evoluir para um pacote mais completo, é só me chamar que a gente desconta o valor já pago.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q7" aria-expanded="false" aria-controls="q7">Como recebo os arquivos após a compra?</button></h3>
+        <div id="q7" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Após a confirmação do pagamento, você recebe por e-mail um link para acessar a plataforma.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q8" aria-expanded="false" aria-controls="q8">O encontro on-line da consultoria tem prazo?</button></h3>
+        <div id="q8" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Sim. Após a compra você recebe um link para agendar o encontro em um prazo de 15 dias.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q9" aria-expanded="false" aria-controls="q9">A .base serve só para arquitetos?</button></h3>
+        <div id="q9" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Ela foi pensada para arquitetos, mas outros profissionais, como engenheiros, também podem usar, porque os documentos e a planilha se adaptam à realidade de quem usa.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Conversão final + formulário ===== -->
+<section class="sec final" id="contato" aria-labelledby="h-final">
+  <div class="wrap final__grid">
+    <div class="rv">
+      <span class="eyebrow" style="color:#B9D3C0">Ainda em dúvida?</span>
+      <h2 id="h-final">Não sabe qual base escolher? Eu te ajudo.</h2>
+      <p class="lead-p mt-3">Deixe seu contato e me conte em que momento você está. Eu te respondo no WhatsApp indicando o plano que faz mais sentido para você.</p>
+      <div class="final__alt">
+        <a class="btn-p" href="#planos" data-event="primary_cta_click" data-cta="final">Ver os planos de novo</a>
+        <a class="btn-s js-wa" href="#" data-wa="duvida" data-event="whatsapp_click" data-cta="final"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg>Prefiro chamar no WhatsApp</a>
+      </div>
+    </div>
+
+    <!-- FORMULÁRIO
+         Integração: Formspree (ou outro provedor que a Nina já tenha).
+         TODO: trocar FORM_ENDPOINT abaixo e no atributo action pelo endpoint real (ex.: https://formspree.io/f/xxxxxxx).
+         Enquanto FORM_ENDPOINT estiver vazio, o formulário fica em MODO DEMONSTRAÇÃO: valida os campos,
+         mas NÃO envia nada e NÃO mostra sucesso. -->
+    <form class="form rv" id="leadForm" action="" method="POST" novalidate data-event-start="form_start">
+      <h3>Me ajuda a escolher</h3>
+      <p class="hint">Leva menos de 1 minuto.</p>
+      <p class="demo-flag" id="demoFlag" hidden>Modo demonstração: o formulário ainda não está conectado ao provedor. Nada será enviado.</p>
+
+      <div class="field">
+        <label for="f-nome">Seu nome</label>
+        <input id="f-nome" name="nome" type="text" autocomplete="name" required minlength="2">
+        <p class="err" id="e-nome">Digite seu nome.</p>
+      </div>
+      <div class="field">
+        <label for="f-wa">WhatsApp <small>(com DDD)</small></label>
+        <input id="f-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(32) 99999-9999" required pattern="[\d\s()+\-]{10,}">
+        <p class="err" id="e-wa">Digite um WhatsApp válido com DDD.</p>
+      </div>
+      <div class="field">
+        <label for="f-mom">Em que momento você está?</label>
+        <select id="f-mom" name="momento" required>
+          <option value="">Selecione</option>
+          <option>Ainda estou na faculdade</option>
+          <option>Formada, ainda sem clientes</option>
+          <option>Já atendo, mas tenho dificuldade para cobrar</option>
+        </select>
+        <p class="err" id="e-mom">Escolha uma opção.</p>
+      </div>
+      <div class="field">
+        <label for="f-plano">Qual plano te interessa? <small>(opcional)</small></label>
+        <select id="f-plano" name="plano_interesse">
+          <option value="">Ainda não sei</option>
+          <option>.base documentos (R$ 47)</option>
+          <option>.base precificação (R$ 157)</option>
+          <option>.base consultoria (R$ 527)</option>
+        </select>
+      </div>
+
+      <!-- Anti-spam (honeypot) -->
+      <div class="hp" aria-hidden="true"><label for="f-site">Não preencha</label><input id="f-site" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+      <!-- Rastreamento de campanha (preenchido via JS) -->
+      <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign">
+      <input type="hidden" name="utm_content"><input type="hidden" name="utm_term"><input type="hidden" name="gclid"><input type="hidden" name="fbclid">
+      <input type="hidden" name="pagina" value=".base landing page">
+
+      <button class="btn-p" type="submit" id="fBtn">Quero ajuda para escolher</button>
+      <p class="form__status" id="fStatus" role="status" aria-live="polite"></p>
+      <!-- TODO: linkar a política de privacidade quando a Nina tiver uma (URL real). -->
+      <p class="form__legal">Seus dados são usados só para a Nina entrar em contato sobre a .base. Nada de spam.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== Rodapé ===== -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__top">
+      <a class="logo" href="#topo"><svg aria-hidden="true"><use href="#logo-dots"/></svg>.base</a>
+      <ul class="ft__links">
+        <li><a href="https://www.instagram.com/nicampvale/" target="_blank" rel="noopener">Instagram @nicampvale</a></li>
+        <li><a class="js-wa" href="#" data-wa="duvida" data-event="whatsapp_click" data-cta="footer">WhatsApp</a></li>
+        <li><a href="mailto:nicampvale@gmail.com">nicampvale@gmail.com</a></li>
+      </ul>
+    </div>
+    <div class="ft__base">
+      <span>&copy; <span id="yr">2026</span> .base consultoria. Todos os direitos reservados.</span>
+      <span>Desenvolvido por <a href="https://nettinexe.github.io/nettin.dev/" target="_blank" rel="noopener">nettin.dev</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Barra fixa de CTA (só mobile) -->
+<div class="mbar" id="mbar">
+  <a class="btn-p" href="#planos" data-event="primary_cta_click" data-cta="mobile_bar">Ver planos</a>
+  <a class="btn-s js-wa" href="#" data-wa="duvida" data-event="whatsapp_click" data-cta="mobile_bar" aria-label="Falar no WhatsApp"><svg width="22" height="22" aria-hidden="true"><use href="#i-wa"/></svg></a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script>
+(function(){
+  "use strict";
+
+  /* ===== Config ===== */
+  var WA_NUMBER = "5532984664317";
+  var WA_MSG = {
+    duvida: "Olá, Nina! Vim pelo site da .base e tenho uma dúvida sobre os planos.",
+    consultoria: "Olá, Nina! Vim pelo site da .base e quero contratar a .base consultoria."
+  };
+  var FORM_ENDPOINT = ""; // TODO: endpoint real do provedor (ex.: https://formspree.io/f/xxxxxxx)
+  var TRACK_KEYS = ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","fbclid"];
+
+  /* ===== Eventos de mensuração =====
+     Envia para dataLayer (GTM/GA4) e, se instalados, para gtag e Meta Pixel. Sem IDs inventados. */
+  window.dataLayer = window.dataLayer || [];
+  function track(name, params){
+    params = params || {};
+    window.dataLayer.push(Object.assign({event:name}, params));
+    if (typeof window.gtag === "function") window.gtag("event", name, params);
+    if (typeof window.fbq === "function"){
+      var map = {begin_checkout:"InitiateCheckout", whatsapp_click:"Contact", generate_lead:"Lead"};
+      if (map[name]) window.fbq("track", map[name], params.value ? {value:params.value, currency:"BRL"} : {});
+    }
+  }
+
+  /* ===== UTMs: guarda na sessão e repassa ===== */
+  var qs = new URLSearchParams(location.search), utm = {};
+  TRACK_KEYS.forEach(function(k){
+    var v = qs.get(k) || sessionStorage.getItem("base_"+k) || "";
+    if (qs.get(k)) sessionStorage.setItem("base_"+k, v); // só parâmetros de campanha, nenhum dado pessoal
+    if (v) utm[k] = v;
+  });
+
+  // Repassa UTMs ao checkout da Kiwify (que aceita utm_* na URL) para atribuir a venda ao anúncio.
+  document.querySelectorAll(".js-checkout").forEach(function(a){
+    try{
+      var u = new URL(a.href);
+      Object.keys(utm).forEach(function(k){ if (k.indexOf("utm_")===0) u.searchParams.set(k, utm[k]); });
+      a.href = u.toString();
+    }catch(e){}
+  });
+
+  // Campos ocultos do formulário
+  var form = document.getElementById("leadForm");
+  TRACK_KEYS.forEach(function(k){ var el = form.elements[k]; if (el && utm[k]) el.value = utm[k]; });
+
+  /* ===== WhatsApp ===== */
+  document.querySelectorAll(".js-wa").forEach(function(a){
+    var msg = WA_MSG[a.dataset.wa] || WA_MSG.duvida;
+    a.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
+    a.target = "_blank"; a.rel = "noopener";
+  });
+
+  /* ===== Cliques rastreados ===== */
+  document.addEventListener("click", function(e){
+    var el = e.target.closest("[data-event]");
+    if (!el || el.tagName === "FORM") return;
+    var p = {};
+    if (el.dataset.cta) p.cta_location = el.dataset.cta;
+    if (el.dataset.plan) p.plan = el.dataset.plan;
+    if (el.dataset.value){ p.value = Number(el.dataset.value); p.currency = "BRL"; }
+    track(el.dataset.event, p);
+  });
+
+  /* ===== Formulário ===== */
+  var btn = document.getElementById("fBtn"), status = document.getElementById("fStatus");
+  var btnLabel = btn.textContent, started = false;
+  if (FORM_ENDPOINT) form.action = FORM_ENDPOINT; else document.getElementById("demoFlag").hidden = false;
+
+  form.addEventListener("input", function(){
+    if (!started){ started = true; track("form_start"); }
+  });
+
+  var rules = [
+    {id:"f-nome", err:"e-nome"},
+    {id:"f-wa", err:"e-wa", test:function(v){ return v.replace(/\D/g,"").length >= 10; }},
+    {id:"f-mom", err:"e-mom"}
+  ];
+  function validate(){
+    var ok = true, first = null;
+    rules.forEach(function(r){
+      var el = document.getElementById(r.id), f = el.closest(".field");
+      var valid = el.checkValidity() && (!r.test || r.test(el.value));
+      f.classList.toggle("invalid", !valid);
+      el.setAttribute("aria-invalid", valid ? "false" : "true");
+      if (!valid){ el.setAttribute("aria-describedby", r.err); ok = false; first = first || el; }
+      else el.removeAttribute("aria-describedby");
+    });
+    if (first) first.focus();
+    return ok;
+  }
+  function setStatus(msg, cls){ status.textContent = msg; status.className = "form__status " + (cls||""); }
+  function setLoading(on){ btn.disabled = on; btn.textContent = on ? "Enviando..." : btnLabel; }
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    if (!validate()){ setStatus("Confira os campos destacados.", "bad"); track("form_error",{reason:"validation"}); return; }
+    if (form.elements._gotcha.value) return; // bot
+
+    if (!FORM_ENDPOINT){
+      setStatus("Formulário em modo demonstração: nada foi enviado. Use o botão do WhatsApp.", "bad");
+      return;
+    }
+
+    setLoading(true); setStatus("");
+    var ctrl = new AbortController(), timer = setTimeout(function(){ ctrl.abort(); }, 15000);
+    fetch(FORM_ENDPOINT, {method:"POST", body:new FormData(form), headers:{"Accept":"application/json"}, signal:ctrl.signal})
+      .then(function(res){
+        clearTimeout(timer);
+        if (!res.ok) throw new Error("http_" + res.status);
+        form.reset(); started = false;
+        setStatus("Recebi! Em breve te chamo no WhatsApp.", "ok");
+        track("generate_lead", Object.assign({}, utm));
+      })
+      .catch(function(err){
+        setStatus("Não consegui enviar agora. Tente de novo ou me chame no WhatsApp.", "bad");
+        track("form_error", {reason: err.name === "AbortError" ? "timeout" : String(err.message)});
+      })
+      .finally(function(){ setLoading(false); });
+  });
+
+  /* ===== UI ===== */
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  var hd = document.querySelector(".hd"), mbar = document.getElementById("mbar"), hero = document.querySelector(".hero");
+  function onScroll(){
+    var y = window.scrollY;
+    hd.classList.toggle("is-scrolled", y > 8);
+    mbar.classList.toggle("show", y > hero.offsetHeight * .7);
+  }
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, {rootMargin:"0px 0px -8% 0px"});
+    document.querySelectorAll(".rv").forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll(".rv").forEach(function(el){ el.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>
