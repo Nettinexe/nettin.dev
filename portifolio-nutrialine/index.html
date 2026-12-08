@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Aline Ferreira | Nutrição Esportiva e Comportamental — Juiz de Fora e On-line</title>
+<meta name="description" content="Acompanhamento nutricional para mulheres que querem emagrecer com definição muscular, controlar a fome e a compulsão e melhorar intestino e metabolismo. Atendimento em Juiz de Fora e on-line.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Aline Ferreira — Nutrição Esportiva e Comportamental">
+<meta property="og:title" content="Aline Ferreira | Nutrição Esportiva e Comportamental">
+<meta property="og:description" content="Emagrecimento com definição muscular, controle da fome e resultados sustentáveis. Atendimento em Juiz de Fora e on-line.">
+<meta property="og:image" content="assets/aline-hero.webp">
+<!-- CANONICAL: incluir apenas quando a URL real do site existir
+<link rel="canonical" href="[INSERIR URL REAL]"> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+/* ==========================================================
+   SISTEMA VISUAL — Aline Ferreira
+   ========================================================== */
+:root{
+  --bg:#FAFAF7;
+  --surface:#F3F6F3;
+  --surface-2:#FFF4F0;
+  --primary:#5E9F8B;
+  --primary-dark:#3E6E63;
+  --secondary:#E9A89B;
+  --secondary-dark:#C97868;
+  --text:#1F2A28;
+  --text-soft:#5C6664;
+  --border:rgba(31,42,40,.10);
+  --white:#FFFFFF;
+  --accent:#D8B88A;
+
+  --font-display:"Sora","Segoe UI",system-ui,-apple-system,sans-serif;
+  --font-body:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
+
+  --t--1:clamp(.76rem,.73rem + .13vw,.83rem);
+  --t-0:clamp(.98rem,.95rem + .18vw,1.05rem);
+  --t-1:clamp(1.08rem,1.02rem + .3vw,1.22rem);
+  --t-2:clamp(1.35rem,1.18rem + .78vw,1.85rem);
+  --t-3:clamp(1.8rem,1.42rem + 1.7vw,2.9rem);
+  --t-4:clamp(2.35rem,1.7rem + 2.9vw,4.1rem);
+
+  --s-1:.5rem; --s-2:1rem; --s-3:1.5rem; --s-4:2.25rem; --s-5:3.25rem; --s-6:4.5rem;
+  --band-y:clamp(3.75rem,7vw,6.75rem);
+  --shell:1240px;
+  --r-s:6px; --r-m:14px; --r-l:28px; --r-pill:999px;
+  --lift:0 22px 45px -32px rgba(31,42,40,.55);
+  --ease:cubic-bezier(.2,.7,.3,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;overflow-x:hidden}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:var(--font-body);font-size:var(--t-0);line-height:1.68;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.12;letter-spacing:-.02em;margin:0}
+p{margin:0 0 var(--s-2)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--primary-dark);outline-offset:3px;border-radius:3px}
+
+.shell{width:min(100% - 2.5rem,var(--shell));margin-inline:auto}
+.band{padding-block:var(--band-y);position:relative}
+.band--surface{background:var(--surface)}
+.band--peach{background:var(--surface-2)}
+.band--deep{background:var(--primary-dark);color:#EEF5F2}
+
+.kicker{
+  display:inline-flex;align-items:center;gap:.6rem;font-size:var(--t--1);font-weight:600;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--primary-dark);margin:0 0 var(--s-2);
+}
+.kicker::before{content:"";width:22px;height:2px;background:var(--secondary-dark);border-radius:2px}
+.band--deep .kicker{color:var(--accent)}
+.band--deep .kicker::before{background:var(--accent)}
+
+.h-xl{font-size:var(--t-4);line-height:1.02}
+.h-lg{font-size:var(--t-3)}
+.h-md{font-size:var(--t-2)}
+.lede{font-size:var(--t-1);color:var(--text-soft);line-height:1.62;max-width:58ch}
+.band--deep .lede{color:rgba(238,245,242,.8)}
+.soft{color:var(--text-soft)}
+.measure{max-width:22ch}
+.measure-lg{max-width:30ch}
+
+/* Botões --------------------------------------------------- */
+.btn-a{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  min-height:54px;padding:.9rem 1.75rem;border-radius:var(--r-pill);
+  font-family:var(--font-body);font-size:var(--t--1);font-weight:600;letter-spacing:.05em;
+  text-transform:uppercase;text-decoration:none;border:1.5px solid transparent;cursor:pointer;
+  transition:transform .3s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease),box-shadow .3s var(--ease),color .3s var(--ease);
+}
+.btn-a--solid{background:var(--primary-dark);color:var(--white);box-shadow:0 14px 26px -18px rgba(62,110,99,.95)}
+.btn-a--solid:hover{background:#2F564D;color:var(--white);transform:translateY(-3px)}
+.btn-a--line{background:transparent;color:var(--primary-dark);border-color:var(--border)}
+.btn-a--line:hover{border-color:var(--primary-dark);transform:translateY(-3px)}
+.btn-a--coral{background:var(--secondary-dark);color:var(--white)}
+.btn-a--coral:hover{background:#B36455;color:var(--white);transform:translateY(-3px)}
+.btn-a--light{background:var(--bg);color:var(--primary-dark)}
+.btn-a--light:hover{background:var(--white);transform:translateY(-3px)}
+.btn-a--line-light{background:transparent;color:#EEF5F2;border-color:rgba(238,245,242,.35)}
+.btn-a--line-light:hover{border-color:#EEF5F2;transform:translateY(-3px)}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:var(--s-3)}
+.wa{color:#25D366;flex:none}
+.btn-a--solid .wa,.btn-a--coral .wa{color:#8FE9B0}
+
+/* Cabeçalho ------------------------------------------------ */
+.hd{position:sticky;top:0;z-index:70;background:rgba(250,250,247,.9);backdrop-filter:saturate(150%) blur(10px);transition:box-shadow .35s var(--ease)}
+.hd.stuck{box-shadow:0 1px 0 var(--border)}
+.hd__in{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);min-height:74px}
+.logo{text-decoration:none;display:flex;align-items:center;gap:.7rem}
+.logo__mark{
+  width:38px;height:38px;border-radius:12px;background:var(--primary-dark);color:var(--white);
+  display:grid;place-items:center;font-family:var(--font-display);font-weight:700;font-size:.95rem;letter-spacing:-.04em;flex:none;
+}
+.logo__txt{line-height:1.15}
+.logo__name{display:block;font-family:var(--font-display);font-weight:600;font-size:1.02rem;color:var(--text)}
+.logo__crn{display:block;font-size:.66rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--text-soft)}
+.nav{display:flex;align-items:center;gap:1.85rem}
+.nav a{text-decoration:none;font-size:.9rem;font-weight:500;color:var(--text-soft);position:relative;padding:.3rem 0}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;background:var(--secondary-dark);border-radius:2px;transition:right .35s var(--ease)}
+.nav a:hover{color:var(--text)}
+.nav a:hover::after{right:0}
+.hd .btn-a{padding:.65rem 1.3rem;min-height:46px}
+.burger{display:none;width:46px;height:46px;border:1.5px solid var(--border);background:transparent;border-radius:14px;align-items:center;justify-content:center;cursor:pointer}
+.burger i{display:block;width:18px;height:2px;background:var(--primary-dark);border-radius:2px;position:relative}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--primary-dark);border-radius:2px}
+.burger i::before{top:-6px}.burger i::after{top:6px}
+
+.panel{position:fixed;inset:0;z-index:90;background:var(--bg);padding:1.15rem;display:flex;flex-direction:column;transform:translateX(100%);visibility:hidden;transition:transform .4s var(--ease),visibility .4s}
+.panel.open{transform:none;visibility:visible}
+.panel__top{display:flex;align-items:center;justify-content:space-between}
+.panel__x{width:46px;height:46px;border-radius:14px;border:1.5px solid var(--border);background:transparent;font-size:1.5rem;line-height:1;color:var(--primary-dark);cursor:pointer}
+.panel nav{display:flex;flex-direction:column;margin-top:var(--s-4)}
+.panel nav a{text-decoration:none;font-family:var(--font-display);font-weight:600;font-size:1.6rem;color:var(--text);padding:.8rem 0;border-bottom:1px solid var(--border)}
+.panel .btn-a{margin-top:auto;width:100%}
+
+/* HERO ------------------------------------------------------ */
+.hero{position:relative;overflow:hidden;padding-top:clamp(2rem,4vw,3.5rem)}
+.hero__grid{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(1.5rem,3.5vw,3rem);align-items:end}
+.hero__copy{padding-bottom:clamp(3rem,6vw,5.5rem);position:relative;z-index:4}
+.hero__title{font-size:var(--t-4);margin-bottom:var(--s-3);max-width:15ch;font-weight:700}
+.hero__title mark{
+  color:var(--primary-dark);
+  background:linear-gradient(to top,rgba(233,168,155,.5) 0 .26em,transparent .26em);
+  -webkit-box-decoration-break:clone;box-decoration-break:clone;
+  border-radius:3px;padding-inline:.02em;
+}
+.hero__sub{max-width:46ch;margin-bottom:var(--s-3)}
+.hero__meta{display:flex;align-items:center;gap:.55rem;margin-top:var(--s-4);font-size:.9rem;color:var(--text-soft)}
+.hero__meta b{color:var(--text);font-weight:600}
+
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:var(--s-3)}
+.chip{
+  font-size:.72rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;
+  padding:.42rem .85rem;border-radius:var(--r-pill);background:var(--surface);
+  color:var(--primary-dark);border:1px solid var(--border);
+}
+.chip--coral{background:var(--surface-2);color:var(--secondary-dark)}
+
+.hero__stage{position:relative;align-self:end;min-height:clamp(340px,48vw,620px);display:flex;justify-content:center;align-items:flex-end}
+.hero__panel{position:absolute;z-index:0;top:0;bottom:0;left:8%;right:-6%;background:var(--surface);border-radius:var(--r-l) var(--r-l) 0 0}
+.hero__disc{position:absolute;z-index:1;width:min(76%,420px);aspect-ratio:1;border-radius:50%;background:var(--surface-2);left:46%;top:18%;transform:translateX(-50%)}
+.hero__arc{position:absolute;z-index:1;width:min(96%,540px);left:50%;top:8%;transform:translateX(-50%);color:var(--primary);opacity:.5}
+.hero__arc svg{width:100%;height:auto;display:block}
+.cutout{width:100%;height:auto;object-fit:contain;position:relative;z-index:3;filter:drop-shadow(0 26px 38px rgba(31,42,40,.2))}
+/* a foto do hero termina na cintura: o degradê dissolve o corte reto na base do painel */
+.hero__stage .cutout{-webkit-mask-image:linear-gradient(to bottom,#000 88%,transparent 100%);mask-image:linear-gradient(to bottom,#000 88%,transparent 100%)}
+.hero__seal{
+  position:absolute;z-index:4;bottom:12%;left:-1.5rem;background:var(--white);border-radius:var(--r-m);
+  padding:.85rem 1.1rem;box-shadow:var(--lift);border:1px solid var(--border);max-width:190px;
+}
+.hero__seal b{display:block;font-family:var(--font-display);font-size:.95rem;font-weight:600;color:var(--primary-dark);line-height:1.25}
+.hero__seal span{display:block;font-size:.74rem;color:var(--text-soft);margin-top:.15rem}
+
+/* RIBBON (elemento assinatura) ------------------------------- */
+.ribbon-wrap{overflow:hidden;position:relative;z-index:5}
+.ribbon{background:var(--primary-dark);color:#EEF5F2;transform:rotate(-1.6deg) scale(1.06);margin-block:clamp(1.5rem,3vw,2.75rem);overflow:hidden;position:relative}
+.ribbon__track{display:flex;width:max-content;animation:slide 34s linear infinite}
+.ribbon__seq{display:flex;align-items:center;padding-block:.85rem;flex:none}
+.ribbon__seq span{font-family:var(--font-display);font-weight:600;font-size:clamp(.85rem,1.6vw,1.05rem);letter-spacing:.1em;text-transform:uppercase;padding-inline:1.1rem;white-space:nowrap}
+.ribbon__seq i{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* DOR -------------------------------------------------------- */
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-m);overflow:hidden;margin-top:var(--s-4)}
+.pain{background:var(--bg);padding:var(--s-3);display:flex;gap:.9rem;align-items:flex-start;transition:background-color .3s var(--ease)}
+.pain:hover{background:var(--surface-2)}
+.pain__i{width:30px;height:30px;border-radius:10px;background:var(--surface-2);color:var(--secondary-dark);display:grid;place-items:center;flex:none;margin-top:.15rem}
+.pain p{margin:0;font-size:1rem;font-weight:500;line-height:1.5}
+
+/* PILARES ---------------------------------------------------- */
+.stance{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.pillars{display:grid;gap:var(--s-2);margin-top:var(--s-3)}
+.pillar{background:var(--white);border:1px solid var(--border);border-radius:var(--r-m);padding:var(--s-3);display:grid;grid-template-columns:auto 1fr;gap:1.1rem;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.pillar:hover{transform:translateY(-3px);box-shadow:var(--lift)}
+.pillar__i{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--surface);color:var(--primary-dark);flex:none}
+.pillar:nth-child(2) .pillar__i{background:var(--surface-2);color:var(--secondary-dark)}
+.pillar h3{font-size:1.12rem;margin-bottom:.25rem}
+.pillar p{margin:0;font-size:.95rem;color:var(--text-soft)}
+
+/* MÉTODO ------------------------------------------------------ */
+.method{display:grid;grid-template-columns:.88fr 1.12fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.method__stage{position:relative;display:flex;justify-content:center;align-items:flex-end;
+  background:var(--surface-2);border-radius:var(--r-l);overflow:hidden;padding-top:clamp(1.5rem,3vw,2.5rem);aspect-ratio:4/5}
+.method__stage .cutout{filter:none;max-height:100%;width:auto;align-self:flex-end;
+  -webkit-mask-image:linear-gradient(to bottom,#000 88%,transparent 100%);mask-image:linear-gradient(to bottom,#000 95%,transparent 100%)}
+.method__block{display:none}
+.method__ring{position:absolute;z-index:1;width:min(86%,400px);top:6%;left:50%;transform:translateX(-50%);color:var(--primary);opacity:.4}
+.method__ring svg{width:100%;height:auto;display:block}
+.steps{display:grid;gap:0;margin-top:var(--s-3)}
+.step{display:grid;grid-template-columns:auto 1fr;gap:1.25rem;padding:var(--s-3) 0;border-top:1px solid var(--border);align-items:start}
+.step:last-child{border-bottom:1px solid var(--border)}
+.step__n{font-family:var(--font-display);font-weight:700;font-size:.8rem;letter-spacing:.06em;color:var(--white);background:var(--primary-dark);width:34px;height:34px;border-radius:11px;display:grid;place-items:center;flex:none}
+.step h3{font-size:1.15rem;margin-bottom:.2rem}
+.step p{margin:0;font-size:.95rem;color:var(--text-soft)}
+
+/* ÁREAS -------------------------------------------------------- */
+.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-2);margin-top:var(--s-4)}
+.area{background:var(--white);border:1px solid var(--border);border-radius:var(--r-m);padding:var(--s-3);position:relative;overflow:hidden;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.area:hover{transform:translateY(-4px);box-shadow:var(--lift)}
+.area::after{content:"";position:absolute;right:-38px;top:-38px;width:96px;height:96px;border-radius:50%;background:var(--surface);transition:background-color .3s var(--ease)}
+.area:hover::after{background:var(--surface-2)}
+.area__i{color:var(--primary-dark);position:relative;z-index:1;margin-bottom:.85rem}
+.area h3{font-size:1.1rem;margin-bottom:.3rem;position:relative;z-index:1}
+.area p{margin:0;font-size:.93rem;color:var(--text-soft);position:relative;z-index:1}
+.area--wide{grid-column:span 1}
+
+/* RESULTADOS --------------------------------------------------- */
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-2);margin-top:var(--s-4)}
+.slot{
+  border:1.5px dashed var(--border);border-radius:var(--r-m);background:var(--white);
+  padding:var(--s-3);min-height:230px;display:flex;flex-direction:column;justify-content:space-between;
+}
+.slot__tag{font-size:.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--secondary-dark)}
+.slot p{margin:var(--s-2) 0 0;font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--text-soft);line-height:1.4}
+.slot__foot{font-size:.8rem;color:var(--text-soft);margin-top:var(--s-3);padding-top:var(--s-2);border-top:1px solid var(--border)}
+.proof__note{margin-top:var(--s-3);font-size:.85rem;color:var(--text-soft)}
+
+/* SOBRE --------------------------------------------------------- */
+.about{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.portrait{position:relative}
+.portrait__frame{border-radius:var(--r-l);overflow:hidden;position:relative;z-index:2;box-shadow:var(--lift)}
+.portrait__frame img{width:100%;height:auto;display:block;aspect-ratio:4/5;object-fit:cover}
+.portrait__block{position:absolute;z-index:1;width:62%;aspect-ratio:1;border-radius:var(--r-l);background:var(--secondary);opacity:.28;right:-5%;bottom:-5%}
+.portrait__dot{position:absolute;z-index:1;width:38%;aspect-ratio:1;border-radius:50%;background:var(--primary);opacity:.16;left:-8%;top:-6%}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-2);margin-top:var(--s-4);padding:0}
+.creds > div{background:var(--white);border:1px solid var(--border);border-radius:var(--r-s);padding:.9rem 1.05rem}
+.creds dt{font-size:.66rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--secondary-dark);margin-bottom:.25rem}
+.creds dd{margin:0;font-size:.92rem;color:var(--text-soft)}
+
+/* CONSULTÓRIO ---------------------------------------------------- */
+.care{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.modes{display:grid;gap:var(--s-2);margin-top:var(--s-3)}
+.mode{display:grid;grid-template-columns:auto 1fr;gap:1.1rem;padding:var(--s-3);background:var(--white);border:1px solid var(--border);border-radius:var(--r-m)}
+.mode__i{width:42px;height:42px;border-radius:13px;background:var(--surface);color:var(--primary-dark);display:grid;place-items:center;flex:none}
+.mode h3{font-size:1.08rem;margin-bottom:.2rem}
+.mode p{margin:0;font-size:.93rem;color:var(--text-soft)}
+.room-slot{
+  border:1.5px dashed var(--border);border-radius:var(--r-l);background:var(--surface);
+  aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:var(--s-3);
+}
+.room-slot span{font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--text-soft);max-width:24ch;line-height:1.7}
+.room-photo{border-radius:var(--r-l);aspect-ratio:4/3;width:100%;height:100%;object-fit:cover;display:block}
+
+/* FAQ ------------------------------------------------------------ */
+.faq{max-width:860px;margin-inline:auto}
+.accordion{--bs-accordion-bg:transparent;--bs-accordion-border-color:var(--border);--bs-accordion-border-radius:0;--bs-accordion-inner-border-radius:0;--bs-accordion-btn-focus-box-shadow:none;--bs-accordion-active-bg:transparent;--bs-accordion-active-color:var(--primary-dark);--bs-accordion-btn-padding-x:0;--bs-accordion-btn-padding-y:1.15rem;--bs-accordion-body-padding-x:0;--bs-accordion-body-padding-y:0}
+.accordion-item{border-left:0;border-right:0;border-top:0}
+.accordion-item:first-of-type{border-top:1px solid var(--border)}
+.accordion-button{font-family:var(--font-display);font-weight:600;font-size:1.06rem;color:var(--text);box-shadow:none!important;letter-spacing:-.01em}
+.accordion-button:not(.collapsed){color:var(--primary-dark)}
+.accordion-button::after{width:.95rem;height:.95rem;background-size:.95rem}
+.accordion-body{color:var(--text-soft);max-width:66ch;padding-bottom:1.35rem;font-size:.97rem}
+.todo{color:var(--secondary-dark);font-weight:500}
+
+/* CONVERSÃO -------------------------------------------------------- */
+.convert{overflow:hidden}
+.convert__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.convert__side{position:relative;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.form-card{background:var(--bg);border-radius:var(--r-l);padding:clamp(1.35rem,3vw,2.15rem);box-shadow:0 34px 60px -40px rgba(0,0,0,.6)}
+.form-card h3{font-size:1.25rem;margin-bottom:.35rem;color:var(--text)}
+.form-card > p{font-size:.9rem;color:var(--text-soft)}
+.f{margin-bottom:1rem}
+.f label{display:block;font-size:.74rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--primary-dark);margin-bottom:.4rem}
+.f input,.f select{
+  width:100%;min-height:52px;padding:.7rem .95rem;border:1.5px solid var(--border);border-radius:var(--r-s);
+  background:var(--white);color:var(--text);font-family:var(--font-body);font-size:1rem;transition:border-color .25s var(--ease),box-shadow .25s var(--ease);
+}
+.f input:focus,.f select:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(94,159,139,.18)}
+.f select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%233E6E63' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .95rem center}
+.f .msg{display:block;min-height:1.05rem;font-size:.76rem;color:#B0453A;margin-top:.25rem}
+.f.bad input,.f.bad select{border-color:#B0453A}
+.form-card .btn-a{width:100%}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.status{font-size:.85rem;color:var(--text-soft);text-align:center;margin:.85rem 0 0;min-height:1.3rem}
+.legal{font-size:.76rem;color:var(--text-soft);text-align:center;margin:.5rem 0 0;line-height:1.5}
+
+/* RODAPÉ ------------------------------------------------------------ */
+.ft{background:var(--bg);border-top:1px solid var(--border);padding-block:var(--s-5) var(--s-3)}
+.ft__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:var(--s-4)}
+.ft__t{font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--secondary-dark);margin-bottom:.85rem}
+.ft__l{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.92rem;color:var(--text-soft)}
+.ft__l a{text-decoration:none;color:var(--text-soft);transition:color .25s var(--ease)}
+.ft__l a:hover{color:var(--primary-dark)}
+.ft__base{margin-top:var(--s-4);padding-top:var(--s-3);border-top:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.79rem;color:var(--text-soft)}
+.ft__base a{color:var(--primary-dark);text-decoration:none}
+
+/* Revelação (ativa apenas com JS) ------------------------------------ */
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv-img{opacity:0;transform:translateY(26px) scale(.99);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.in,.js .rv-img.in{opacity:1;transform:none}
+.js .rv[data-d="1"]{transition-delay:.08s}
+.js .rv[data-d="2"]{transition-delay:.16s}
+.js .rv[data-d="3"]{transition-delay:.24s}
+.js .rv[data-d="4"]{transition-delay:.32s}
+
+/* ==========================================================
+   RESPONSIVO
+   ========================================================== */
+@media (max-width:1100px){
+  .nav{gap:1.2rem}
+  .pains{grid-template-columns:repeat(2,1fr)}
+  .areas{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:991px){
+  .nav,.hd .btn-a{display:none}
+  .burger{display:inline-flex}
+  .hero__grid,.stance,.method,.about,.care,.convert__grid{grid-template-columns:1fr}
+  .hero__copy{padding-bottom:var(--s-4)}
+  .hero__title{max-width:none}
+  .hero__stage{order:2;min-height:auto;margin-top:var(--s-2)}
+  .hero__panel{left:0;right:0;border-radius:var(--r-l)}
+  .method__stage,.portrait{order:2;margin-top:var(--s-3)}
+  .proof{grid-template-columns:1fr}
+  .ft__grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  html{scroll-padding-top:78px}
+  .btns{flex-direction:column}
+  .btns .btn-a{width:100%}
+  .cutout{max-height:58vh;width:auto;margin-inline:auto}
+  .hero__stage{flex-wrap:wrap}
+  .hero__seal{position:static;max-width:none;width:100%;margin-top:var(--s-3);box-shadow:none;text-align:center}
+  .hero__disc{width:72%;top:22%}
+  .pains,.areas{grid-template-columns:1fr}
+  .creds{grid-template-columns:1fr}
+  .step{grid-template-columns:1fr;gap:.6rem}
+  .ft__grid{grid-template-columns:1fr}
+  .ribbon{transform:rotate(-1.6deg) scale(1.12)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .ribbon__track{animation:none;width:100%;justify-content:center}
+  .js .rv,.js .rv-img{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+
+<!-- ==================== HEADER ==================== -->
+<header class="hd" id="hd">
+  <div class="shell hd__in">
+    <a class="logo" href="#inicio" aria-label="Aline Ferreira, início da página">
+      <span class="logo__txt">
+        <span class="logo__name">Aline Ferreira</span>
+        <!-- SUBSTITUIR PELO REGISTRO REAL -->
+        <span class="logo__crn">Nutricionista · CRN9 27329</span>
+    </a>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#metodo">Método</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+
+    <a class="btn-a btn-a--line" href="#" data-wa data-event="whatsapp_click">
+      <svg class="wa" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.19 8.19 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+      WhatsApp
+    </a>
+
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="panel"><i></i></button>
+  </div>
+</header>
+
+<div class="panel" id="panel" role="dialog" aria-modal="true" aria-label="Menu de navegação">
+  <div class="panel__top">
+    <span class="logo"><span class="logo__mark" aria-hidden="true">AF</span><span class="logo__txt"><span class="logo__name">Aline Ferreira</span><span class="logo__crn">Nutricionista · [INSERIR CRN]</span></span></span>
+    <button class="panel__x" id="panelX" type="button" aria-label="Fechar menu">&times;</button>
+  </div>
+  <nav aria-label="Navegação mobile">
+    <a href="#inicio">Início</a>
+    <a href="#metodo">Método</a>
+    <a href="#resultados">Resultados</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn-a btn-a--solid" href="#contato">Quero entender meu acompanhamento</a>
+</div>
+
+<main>
+<!-- ==================== HERO ==================== -->
+<section class="hero" id="inicio">
+  <div class="shell">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="kicker rv">Nutrição esportiva e comportamental</p>
+        <h1 class="hero__title rv" data-d="1">Emagreça com <mark>definição muscular</mark> sem abrir mão da estratégia certa para o seu corpo.</h1>
+        <p class="lede hero__sub rv" data-d="2">Acompanhamento nutricional para mulheres que querem emagrecer, melhorar a composição corporal, controlar a fome e construir resultados sustentáveis.</p>
+
+        <div class="btns rv" data-d="2">
+          <a class="btn-a btn-a--solid" href="#contato" data-event="primary_cta_click">Quero entender meu acompanhamento</a>
+          <a class="btn-a btn-a--line" href="#" data-wa data-event="whatsapp_click">
+            <svg class="wa" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.19 8.19 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+            Falar pelo WhatsApp
+          </a>
+        </div>
+
+        <div class="chips rv" data-d="3">
+          <span class="chip">Emagrecimento</span>
+          <span class="chip chip--coral">Definição</span>
+          <span class="chip">Metabolismo</span>
+          <span class="chip chip--coral">Comportamento</span>
+        </div>
+
+        <p class="hero__meta rv" data-d="3">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+          <span><b>Atendimento em Juiz de Fora</b> e on-line</span>
+        </p>
+      </div>
+
+      <!-- IMAGEM 1 (Anexo 1) — foto sem fundo, protagonista da primeira dobra -->
+      <div class="hero__stage">
+        <span class="hero__panel" aria-hidden="true"></span>
+        <span class="hero__disc" aria-hidden="true"></span>
+        <span class="hero__arc" aria-hidden="true">
+          <svg viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.4">
+            <circle cx="200" cy="200" r="192" stroke-dasharray="760 450" stroke-linecap="round"/>
+            <circle cx="200" cy="200" r="150" stroke-dasharray="380 560" stroke-linecap="round" opacity=".6"/>
+          </svg>
+        </span>
+
+        <img class="cutout rv-img" src="aline-hero.svg" alt="Aline Ferreira, nutricionista, com os braços cruzados" width="620" height="881" fetchpriority="high" decoding="async">
+
+        <div class="hero__seal rv" data-d="3">
+          <b>Estratégia individual</b>
+          <span>Nutrição, treino e comportamento no mesmo plano</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Faixa assinatura -->
+  <div class="ribbon-wrap"><div class="ribbon" aria-hidden="true">
+    <div class="ribbon__track">
+      <div class="ribbon__seq">
+        <span>Emagrecimento</span><i></i><span>Definição muscular</span><i></i><span>Metabolismo</span><i></i><span>Comportamento alimentar</span><i></i><span>Intestino</span><i></i><span>Nutrição esportiva</span><i></i>
+      </div>
+      <div class="ribbon__seq">
+        <span>Emagrecimento</span><i></i><span>Definição muscular</span><i></i><span>Metabolismo</span><i></i><span>Comportamento alimentar</span><i></i><span>Intestino</span><i></i><span>Nutrição esportiva</span><i></i>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ==================== IDENTIFICAÇÃO COM A DOR ==================== -->
+<section class="band">
+  <div class="shell">
+    <p class="kicker rv">Identificação</p>
+    <h2 class="h-lg rv measure-lg" data-d="1">Talvez você se reconheça em uma dessas situações…</h2>
+
+    <div class="pains">
+      <div class="pain rv"><span class="pain__i" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M8 3v10"/></svg></span><p>Você treina, mas sente dificuldade para definir</p></div>
+      <div class="pain rv" data-d="1"><span class="pain__i" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M8 3v10"/></svg></span><p>Seu peso não muda mesmo tentando “fazer tudo certo”</p></div>
+      <div class="pain rv" data-d="2"><span class="pain__i" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M8 3v10"/></svg></span><p>A fome à noite atrapalha seus resultados</p></div>
+      <div class="pain rv"><span class="pain__i" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M8 3v10"/></svg></span><p>Você emagrece, mas não consegue manter</p></div>
+      <div class="pain rv" data-d="1"><span class="pain__i" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M8 3v10"/></svg></span><p>Seu intestino parece interferir no seu progresso</p></div>
+      <div class="pain rv" data-d="2"><span class="pain__i" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M8 3v10"/></svg></span><p>A compulsão faz você sair da rotina com frequência</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== POSICIONAMENTO / DIFERENCIAL ==================== -->
+<section class="band band--surface">
+  <div class="shell stance">
+    <div>
+      <p class="kicker rv">Diferencial</p>
+      <h2 class="h-lg rv measure" data-d="1">Seu resultado não depende apenas de comer menos.</h2>
+      <p class="lede rv" data-d="2" style="margin-top:var(--s-2)">Um processo que se sustenta considera a sua rotina, o seu comportamento diante da comida, o treino que você faz, a composição corporal, o metabolismo, o intestino e — principalmente — o quanto o plano é possível de seguir no dia a dia.</p>
+    </div>
+
+    <div class="pillars">
+      <article class="pillar rv" data-d="1">
+        <span class="pillar__i" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17l5-6 4 4 5-8 4 5"/><path d="M3 21h18"/></svg></span>
+        <div><h3>Estratégia nutricional</h3><p>Distribuição alimentar construída a partir do seu objetivo, do seu treino e da sua rotina real — não de um modelo padrão.</p></div>
+      </article>
+      <article class="pillar rv" data-d="2">
+        <span class="pillar__i" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15c3-6 6 4 8-2s4 3 8-3"/><circle cx="4" cy="15" r="1.3"/></svg></span>
+        <div><h3>Comportamento alimentar</h3><p>Trabalho sobre fome, saciedade e episódios de compulsão, para que o plano deixe de depender só de força de vontade.</p></div>
+      </article>
+      <article class="pillar rv" data-d="3">
+        <span class="pillar__i" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v4h-4"/></svg></span>
+        <div><h3>Resultados sustentáveis</h3><p>Ajustes contínuos ao longo do acompanhamento, para que a mudança se mantenha depois que o objetivo é alcançado.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MÉTODO ==================== -->
+<section class="band" id="metodo">
+  <div class="shell method">
+    <!-- IMAGEM 3 (Anexo 3) — tratada como recorte, integrada à composição geométrica -->
+    <div class="method__stage">
+      <span class="method__ring" aria-hidden="true">
+        <svg viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.4">
+          <circle cx="200" cy="200" r="190" stroke-dasharray="640 520" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <img class="cutout rv-img" src="aline-metodo.svg" alt="Aline Ferreira segurando uma tigela de frutas frescas" width="675" height="999" loading="lazy" decoding="async">
+    </div>
+
+    <div>
+      <p class="kicker rv">Método</p>
+      <h2 class="h-lg rv measure-lg" data-d="1">Como funciona o acompanhamento</h2>
+
+      <div class="steps">
+        <article class="step rv" data-d="1">
+          <span class="step__n" aria-hidden="true">01</span>
+          <div><h3>Avaliação</h3><p>Levantamento da sua rotina, histórico alimentar, treino, sintomas intestinais, comportamento diante da comida e objetivo.</p></div>
+        </article>
+        <article class="step rv" data-d="2">
+          <span class="step__n" aria-hidden="true">02</span>
+          <div><h3>Estratégia</h3><p>Montagem do plano alimentar e das orientações, ajustados ao seu objetivo de composição corporal e ao que cabe no seu dia.</p></div>
+        </article>
+        <article class="step rv" data-d="3">
+          <span class="step__n" aria-hidden="true">03</span>
+          <div><h3>Acompanhamento</h3><p>Retornos para analisar evolução, aderência, fome, energia no treino e as dificuldades que apareceram no caminho.</p></div>
+        </article>
+        <article class="step rv" data-d="4">
+          <span class="step__n" aria-hidden="true">04</span>
+          <div><h3>Ajustes</h3><p>Correções de rota para que a estratégia continue funcionando conforme o corpo, a rotina e a fase mudam.</p></div>
+        </article>
+      </div>
+
+      <div class="btns rv">
+        <a class="btn-a btn-a--solid" href="#contato" data-event="primary_cta_click">Quero entender meu acompanhamento</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ÁREAS DE ATUAÇÃO ==================== -->
+<!-- CONFIRMAR COM A PROFISSIONAL TODAS AS ÁREAS ANTES DA PUBLICAÇÃO -->
+<section class="band band--peach">
+  <div class="shell">
+    <p class="kicker rv">Áreas de atuação</p>
+    <h2 class="h-lg rv measure-lg" data-d="1">Em quais áreas eu posso te ajudar</h2>
+
+    <div class="areas">
+      <article class="area rv">
+        <span class="area__i" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6.5 9.5 4 12l2.5 2.5M17.5 9.5 20 12l-2.5 2.5"/><path d="M9 12h6"/></svg></span>
+        <h3>Emagrecimento com definição muscular</h3>
+        <p>Perda de gordura conduzida junto do estímulo de treino, com foco em composição corporal.</p>
+      </article>
+      <article class="area rv" data-d="1">
+        <span class="area__i" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h3l2-5 3 11 3-8 2 4h5"/></svg></span>
+        <h3>Nutrição esportiva</h3>
+        <p>Alimentação em torno do treino, energia para performance e recuperação.</p>
+      </article>
+      <article class="area rv" data-d="2">
+        <span class="area__i" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20s-7-4.3-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.7 12 20 12 20Z"/></svg></span>
+        <h3>Compulsão alimentar</h3>
+        <p>Trabalho sobre gatilhos, fome noturna e episódios que tiram você da rotina.</p>
+      </article>
+      <article class="area rv">
+        <span class="area__i" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 4v6c0 3 4 3 4 6s-3 3-3 4"/><path d="M16 4v5c0 4-4 4-4 7"/></svg></span>
+        <h3>Intestino e metabolismo</h3>
+        <p>Ajustes alimentares voltados ao funcionamento intestinal e à resposta metabólica.</p>
+      </article>
+      <article class="area rv" data-d="1">
+        <span class="area__i" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></span>
+        <h3>Reeducação e consistência</h3>
+        <p>Construção de hábitos que se mantêm depois que a motivação inicial passa.</p>
+      </article>
+      <article class="area rv" data-d="2" style="background:var(--primary-dark);border-color:var(--primary-dark)">
+        <span class="area__i" style="color:var(--accent)" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h3 style="color:#EEF5F2">Não sabe por onde começar?</h3>
+        <p style="color:rgba(238,245,242,.75)">Conte seu objetivo pelo WhatsApp e entenda qual acompanhamento faz mais sentido.</p>
+        <a class="btn-a btn-a--light" style="margin-top:1rem;position:relative;z-index:1;min-height:44px;padding:.6rem 1.2rem" href="#" data-wa data-event="whatsapp_click">Falar agora</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== RESULTADOS / PROVA SOCIAL ==================== -->
+<!-- SUBSTITUIR TODOS OS ESPAÇOS ABAIXO POR DEPOIMENTOS, PRINTS E EVOLUÇÕES REAIS E AUTORIZADOS -->
+<section class="band" id="resultados">
+  <div class="shell">
+    <p class="kicker rv">Resultados</p>
+    <h2 class="h-lg rv measure-lg" data-d="1">Resultados que vão além da balança</h2>
+    <p class="lede rv" data-d="2" style="margin-top:var(--s-2)">Composição corporal, energia no treino, controle da fome e constância na rotina dizem mais sobre o processo do que um número isolado.</p>
+
+    <div class="proof">
+      <div class="slot rv" data-d="1">
+        <span class="slot__tag">Espaço 01</span>
+        <p>Espaço para depoimento real de paciente</p>
+        <span class="slot__foot">[INSERIR NOME OU INICIAIS] · [INSERIR MODALIDADE]</span>
+      </div>
+      <div class="slot rv" data-d="2">
+        <span class="slot__tag">Espaço 02</span>
+        <p>Espaço para print autorizado</p>
+        <span class="slot__foot">[INSERIR CONTEXTO DO PRINT] · uso autorizado</span>
+      </div>
+      <div class="slot rv" data-d="3">
+        <span class="slot__tag">Espaço 03</span>
+        <p>Espaço para evolução real</p>
+        <span class="slot__foot">[INSERIR DESCRIÇÃO DA EVOLUÇÃO] · uso autorizado</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SOBRE A PROFISSIONAL ==================== -->
+<section class="band band--surface" id="sobre">
+  <div class="shell about">
+    <!-- IMAGEM 2 (Anexo 2) — retrato com fundo, em moldura editorial -->
+    <div class="portrait">
+      <span class="portrait__dot" aria-hidden="true"></span>
+      <span class="portrait__block" aria-hidden="true"></span>
+      <div class="portrait__frame rv-img">
+        <img src="aline-sobre.svg" alt="Retrato de Aline Ferreira, nutricionista em Juiz de Fora" width="880" height="1100" loading="lazy" decoding="async">
+      </div>
+    </div>
+
+    <div>
+      <p class="kicker rv">Sobre</p>
+      <h2 class="h-lg rv" data-d="1">Conheça a profissional por trás do acompanhamento</h2>
+      <p class="lede rv" data-d="2" style="margin-top:var(--s-2)">Aline Ferreira é nutricionista com atuação em emagrecimento, definição muscular, comportamento alimentar, intestino e metabolismo. Seu trabalho une estratégia, acompanhamento individualizado e uma visão prática da rotina de cada paciente.</p>
+
+      <!-- PREENCHER COM AS INFORMAÇÕES REAIS — NÃO PUBLICAR COM PLACEHOLDERS -->
+      <dl class="creds rv" data-d="2">
+        <div><dt>Registro profissional</dt><dd>CRN9 27329</dd></div>
+        <div><dt>Formação</dt><dd>[INSERIR FORMAÇÃO REAL]</dd></div>
+        <div><dt>Especializações</dt><dd>[INSERIR ESPECIALIZAÇÕES REAIS]</dd></div>
+        <div><dt>Tempo de atuação</dt><dd>[INSERIR TEMPO DE ATUAÇÃO]</dd></div>
+        <div><dt>Consultório</dt><dd>Juiz de Fora — MG · [INSERIR ENDEREÇO]</dd></div>
+        <div><dt>Modalidade on-line</dt><dd>[INSERIR COMO FUNCIONA O ATENDIMENTO ON-LINE]</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CONSULTÓRIO / ATENDIMENTO ==================== -->
+<section class="band">
+  <div class="shell care">
+    <div>
+      <p class="kicker rv">Atendimento</p>
+      <h2 class="h-lg rv measure-lg" data-d="1">Atendimento presencial em Juiz de Fora e on-line</h2>
+      <p class="lede rv" data-d="2" style="margin-top:var(--s-2)">Você escolhe o formato que se encaixa na sua rotina. O conteúdo do acompanhamento é o mesmo nas duas modalidades: avaliação, estratégia, retornos e ajustes.</p>
+
+      <div class="modes">
+        <article class="mode rv" data-d="1">
+          <span class="mode__i" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg></span>
+          <div><h3>Presencial em Juiz de Fora</h3><p>Consulta em consultório, com avaliação presencial. [INSERIR ENDEREÇO E DIAS DE ATENDIMENTO]</p></div>
+        </article>
+        <article class="mode rv" data-d="2">
+          <span class="mode__i" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg></span>
+          <div><h3>On-line</h3><p>Consulta por videochamada para quem mora em outra cidade ou tem agenda apertada. [INSERIR PLATAFORMA UTILIZADA]</p></div>
+        </article>
+      </div>
+    </div>
+
+    <img class="room-photo rv-img" src="aline-consultorio.jpg" alt="Consultório de Aline Ferreira" width="800" height="600" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<!-- ==================== FAQ ==================== -->
+<section class="band band--surface" id="duvidas">
+  <div class="shell faq">
+    <p class="kicker rv">Antes de conversarmos</p>
+    <h2 class="h-lg rv" data-d="1" style="margin-bottom:var(--s-4)">Dúvidas frequentes</h2>
+
+    <div class="accordion rv" id="faq" data-d="1">
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="false" aria-controls="q1">O atendimento é presencial ou on-line?</button></h3>
+        <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">As duas modalidades estão disponíveis: presencial em Juiz de Fora e on-line para quem mora em outra cidade. Você escolhe o formato na hora de agendar.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false" aria-controls="q2">O acompanhamento serve só para quem quer emagrecer?</button></h3>
+        <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Não. O emagrecimento é um dos objetivos possíveis, mas o acompanhamento também atende quem busca definição muscular, melhora do intestino e do metabolismo, controle da compulsão, nutrição voltada ao treino ou simplesmente mais consistência na alimentação.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3" aria-expanded="false" aria-controls="q3">Como funciona a primeira consulta?</button></h3>
+        <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">A primeira consulta é dedicada à avaliação: rotina, histórico, treino, sintomas, comportamento alimentar e objetivo. A partir daí a estratégia é montada. <span class="todo">[INSERIR DETALHES REAIS: duração, avaliações realizadas e o que a paciente recebe]</span></div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4" aria-expanded="false" aria-controls="q4">O plano alimentar é personalizado?</button></h3>
+        <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Sim. O plano é construído a partir do seu objetivo, das suas preferências, do seu treino e da sua rotina — não existe um modelo aplicado igualmente a todas as pacientes.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5" aria-expanded="false" aria-controls="q5">Você atende pessoas com compulsão alimentar?</button></h3>
+        <div id="q5" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">O comportamento alimentar faz parte do acompanhamento, incluindo episódios de compulsão e fome fora de hora. Dependendo do caso, o trabalho pode ser conduzido em conjunto com outros profissionais de saúde.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q6" aria-expanded="false" aria-controls="q6">O acompanhamento inclui foco em intestino e metabolismo?</button></h3>
+        <div id="q6" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Sim. Sintomas intestinais e resposta metabólica são considerados na avaliação e nas orientações, já que interferem diretamente na evolução do processo.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q7" aria-expanded="false" aria-controls="q7">Como faço para agendar?</button></h3>
+        <div id="q7" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Preencha o formulário desta página ou fale direto pelo WhatsApp. A conversa inicial serve para entender seu objetivo e explicar como o acompanhamento funciona. <span class="todo">[INSERIR INFORMAÇÕES REAIS SOBRE AGENDA, VALORES E FORMAS DE PAGAMENTO]</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CONVERSÃO FINAL ==================== -->
+<section class="band band--deep convert" id="contato">
+  <div class="shell convert__grid">
+    <div class="convert__side">
+      <p class="kicker rv">Primeiro passo</p>
+      <h2 class="h-lg rv" data-d="1">Seu resultado começa com uma estratégia certa para você.</h2>
+      <p class="lede rv" data-d="2">Preencha as informações abaixo e inicie uma conversa para entender qual acompanhamento faz mais sentido para seu objetivo.</p>
+    </div>
+
+    <div class="rv" data-d="1">
+      <!-- FORMULÁRIO DE TRIAGEM: não envia dados a servidor. Monta a mensagem e abre o WhatsApp. -->
+      <form class="form-card" id="form" novalidate>
+        <h3>Comece por aqui</h3>
+        <p>Leva menos de um minuto.</p>
+
+        <div class="f">
+          <label for="f-nome">Seu nome</label>
+          <input type="text" id="f-nome" name="nome" autocomplete="name" required minlength="2" placeholder="Como você gostaria de ser chamada">
+          <span class="msg" id="e-nome" aria-live="polite"></span>
+        </div>
+
+        <div class="f">
+          <label for="f-whats">WhatsApp</label>
+          <input type="tel" id="f-whats" name="whatsapp" autocomplete="tel" inputmode="tel" required placeholder="(00) 00000-0000">
+          <span class="msg" id="e-whats" aria-live="polite"></span>
+        </div>
+
+        <div class="f">
+          <label for="f-mod">Modalidade desejada</label>
+          <select id="f-mod" name="modalidade" required>
+            <option value="" selected disabled>Selecione uma opção</option>
+            <option>Presencial em Juiz de Fora</option>
+            <option>On-line</option>
+            <option>Ainda não sei</option>
+          </select>
+          <span class="msg" id="e-mod" aria-live="polite"></span>
+        </div>
+
+        <div class="f">
+          <label for="f-obj">Principal objetivo</label>
+          <select id="f-obj" name="objetivo" required>
+            <option value="" selected disabled>Selecione uma opção</option>
+            <option>Emagrecimento</option>
+            <option>Definição muscular</option>
+            <option>Controle da compulsão</option>
+            <option>Melhorar intestino/metabolismo</option>
+            <option>Nutrição esportiva</option>
+            <option>Outro</option>
+          </select>
+          <span class="msg" id="e-obj" aria-live="polite"></span>
+        </div>
+
+        <!-- honeypot anti-spam -->
+        <div class="hp" aria-hidden="true"><label for="f-url">Não preencha este campo</label><input type="text" id="f-url" name="url" tabindex="-1" autocomplete="off"></div>
+
+        <button class="btn-a btn-a--coral" type="submit" data-event="generate_lead">
+          <svg class="wa" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.19 8.19 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+          Conversar com a Aline
+        </button>
+
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+        <p class="legal">Seus dados serão usados apenas para iniciar a conversa pelo WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ==================== RODAPÉ ==================== -->
+<footer class="ft">
+  <div class="shell">
+    <div class="ft__grid">
+      <div> <span class="logo"><span class="logo__txt"><span class="logo__name">Aline Ferreira</span><span class="logo__crn">Nutricionista · CRN9 27329</span></span></span>
+        <p class="soft" style="margin-top:var(--s-2);max-width:34ch;font-size:.9rem">Nutrição esportiva e comportamental para mulheres que querem resultado com estratégia e consistência.</p>
+      </div>
+      <div>
+        <p class="ft__t">Atendimento</p>
+        <ul class="ft__l">
+          <li>Presencial em Juiz de Fora — MG</li>
+          <li>Atendimento on-line</li>
+          <li>[INSERIR ENDEREÇO DO CONSULTÓRIO]</li>
+        </ul>
+      </div>
+      <div>
+        <p class="ft__t">Contato</p>
+        <ul class="ft__l">
+          <li><a href="#" data-wa data-event="whatsapp_click">WhatsApp</a></li>
+          <!-- SUBSTITUIR PELO PERFIL REAL -->
+          <li><a href="#" data-ig>Instagram — @nutrialineferreiraoficial</a></li>
+          <li>[INSERIR E-MAIL]</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ft__base">
+      <span>&copy; <span id="yr">2026</span> Aline Ferreira — Nutrição. Todos os direitos reservados.</span>
+      <span>Desenvolvido por <a href="https://nettin.dev" target="_blank" rel="noopener">nettin.dev</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script>
+(function(){
+  'use strict';
+
+  /* ---- Configuração editável ---- */
+  const whatsappNumber = "INSERIR_NUMERO_AQUI";
+  const defaultMessage = "Olá, Aline! Conheci seu trabalho pela sua página e gostaria de entender como funciona o acompanhamento nutricional.";
+  const waLink = (msg) => "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(msg);
+
+  document.querySelectorAll('[data-wa]').forEach(el => { el.href = waLink(defaultMessage); });
+
+  const yr = document.getElementById('yr');
+  if (yr) yr.textContent = new Date().getFullYear();
+
+  /* ---- Cabeçalho ---- */
+  const hd = document.getElementById('hd');
+  const onScroll = () => hd.classList.toggle('stuck', window.scrollY > 10);
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  /* ---- Menu mobile ---- */
+  const burger = document.getElementById('burger');
+  const panel = document.getElementById('panel');
+  const panelX = document.getElementById('panelX');
+  const setPanel = (open) => {
+    panel.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+    (open ? panelX : burger).focus();
+  };
+  burger.addEventListener('click', () => setPanel(true));
+  panelX.addEventListener('click', () => setPanel(false));
+  panel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setPanel(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && panel.classList.contains('open')) setPanel(false); });
+
+  /* ---- Revelação por scroll ---- */
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const items = document.querySelectorAll('.rv, .rv-img');
+  if (reduced || !('IntersectionObserver' in window)) {
+    items.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:.12, rootMargin:'0px 0px -8% 0px'});
+    items.forEach(el => io.observe(el));
+  }
+
+  /* ---- Formulário de triagem -> WhatsApp ---- */
+  const form = document.getElementById('form');
+  const status = document.getElementById('status');
+  const rules = [
+    {id:'f-nome',  err:'e-nome',  msg:'Informe seu nome.',                     ok:v => v.trim().length >= 2},
+    {id:'f-whats', err:'e-whats', msg:'Informe um WhatsApp válido com DDD.',   ok:v => v.replace(/\D/g,'').length >= 10},
+    {id:'f-mod',   err:'e-mod',   msg:'Selecione a modalidade desejada.',      ok:v => v !== ''},
+    {id:'f-obj',   err:'e-obj',   msg:'Selecione seu principal objetivo.',     ok:v => v !== ''}
+  ];
+
+  const mark = (r, message) => {
+    const el = document.getElementById(r.id);
+    el.closest('.f').classList.toggle('bad', !!message);
+    el.setAttribute('aria-invalid', message ? 'true' : 'false');
+    document.getElementById(r.err).textContent = message || '';
+  };
+
+  rules.forEach(r => {
+    const el = document.getElementById(r.id);
+    const clear = () => { if (r.ok(el.value)) mark(r, ''); };
+    el.addEventListener('input', clear);
+    el.addEventListener('change', clear);
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (document.getElementById('f-url').value !== '') return; // honeypot
+
+    let first = null;
+    rules.forEach(r => {
+      const el = document.getElementById(r.id);
+      const valid = r.ok(el.value);
+      mark(r, valid ? '' : r.msg);
+      if (!valid && !first) first = el;
+    });
+
+    if (first) { status.textContent = 'Revise os campos destacados para continuar.'; first.focus(); return; }
+
+    if (whatsappNumber.indexOf('INSERIR') === 0) {
+      status.textContent = 'Número de WhatsApp ainda não configurado nesta página.';
+      return;
+    }
+
+    const nome = document.getElementById('f-nome').value.trim();
+    const mod  = document.getElementById('f-mod').value;
+    const obj  = document.getElementById('f-obj').value;
+    const msg  = "Olá, Aline! Meu nome é " + nome + ". Tenho interesse em atendimento " + mod +
+                 ". Meu principal objetivo é " + obj + ". Gostaria de entender como funciona o acompanhamento.";
+
+    status.textContent = 'Abrindo o WhatsApp…';
+    window.open(waLink(msg), '_blank', 'noopener');
+    setTimeout(() => { status.textContent = 'Se a conversa não abrir, toque no botão do WhatsApp acima.'; }, 2500);
+  });
+
+  /* ---- Ponto de integração de mensuração ----
+     Elementos marcados com data-event: primary_cta_click, whatsapp_click, generate_lead.
+     Conectar a ferramenta de análise somente quando o ID real for fornecido. */
+})();
+</script>
+</body>
+</html>
