@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(file foto1* foto2* foto3* logotipo*)",
+      "Bash(grep -n 'hero__figure{$\\\\|hero__figure{\\\\|sobre__figure{position\\\\|cta__figure{position\\\\|cta__figure{order' index.html)",
+      "Bash(python3 -m pip install --quiet pillow)",
+      "Bash(pip3 install *)",
+      "Bash(cd \"/c/Users/setor/Documents/portifólio/ra_advogados_ass\" && rm -f _extracted_logo.jpg && ls)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" \"https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap\" --max-time 10 -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0 Safari/537.36\")",
+      "Bash(mkdir -p fonts)",
+      "Bash(curl -s -L \"https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2\" -o fonts/inter-latin-var.woff2)",
+      "Bash(curl -s -L \"https://fonts.gstatic.com/s/fraunces/v38/6NU78FyLNQOQZAnv9bYEvDiIdE9Ea92uemAk_WBq8U_9v0c2Wa0KxC9TeA.woff2\" -o fonts/fraunces-latin-var.woff2)",
+      "Bash(curl -s -L \"https://fonts.gstatic.com/s/fraunces/v38/6NUs8FyLNQOQZAnv9ZwNjucMHVn85Ni7emAe9lKqZTnbB-gzTK0K1ChJdt9hFwpX9W37ll9_mv0iQg.woff2\" -o fonts/fraunces-latin-italic-var.woff2)",
+      "Bash(file fonts/*.woff2)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -c \"import sys; print\\(sys.executable\\); print\\(sys.path\\)\")",
+      "Bash(pip3 --version)",
+      "Bash(python3 -m pip show pillow-avif-plugin)",
+      "Bash(/c/Users/setor/AppData/Local/Programs/Python/Python314/python.exe)",
+      "Bash(mv img/logotipo-220-q.webp img/logotipo.webp)",
+      "Bash(rm -f img/logotipo-220.webp)",
+      "Bash(python -m http.server 8791 --bind 127.0.0.1)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://127.0.0.1:8791/index.html)",
+      "Bash(npx --yes playwright --version)",
+      "Bash(node -e \"require\\('playwright'\\)\")"
+    ]
+  }
+}

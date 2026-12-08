@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "brasil-jumbos",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-m", "http.server", "8080", "--directory", "joao_brasiljumbos"],
+      "port": 8080
+    },
+    {
+      "name": "ester-adv",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-m", "http.server", "8081", "--directory", "portifolio-esteradv"],
+      "port": 8081
+    },
+    {
+      "name": "base-consultoria",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-m", "http.server", "8082", "--directory", "base-consultoria"],
+      "port": 8082
+    }
+  ]
+}
