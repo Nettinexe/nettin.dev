@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nayara Lima | Fisioterapeuta — Tratamento de dor e reabilitação pelo movimento</title>
+  <meta name="description" content="Fisioterapia individualizada para dor e reabilitação, com base em ciência e foco no movimento. Agende sua avaliação com a fisioterapeuta Nayara Lima pelo WhatsApp.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#F6EFE7">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Nayara Lima | Fisioterapeuta">
+  <meta property="og:description" content="Sua dor é muito mais do que você imagina. Fisioterapia individualizada, com ciência e movimento.">
+  <meta property="og:image" content="assets/og-nayara.jpg">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap (apenas CSS de reset/utilitários) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <style>
+    :root {
+      --terracota: #B0502A;
+      --terracota-escuro: #8E3E1F;
+      --terracota-claro: #F1DCCF;
+      --salvia: #4F6B52;
+      --salvia-claro: #DCE5D8;
+      --bege: #F6EFE7;
+      --areia: #EDE1D3;
+      --tinta: #2B2420;
+      --tinta-suave: #5C524B;
+      --branco: #FFFDFA;
+
+      --serif: "Fraunces", Georgia, "Times New Roman", serif;
+      --sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+      --raio: 18px;
+      --raio-btn: 999px;
+      --esp-secao: clamp(3.5rem, 8vw, 6.5rem);
+      --largura: 1140px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-size: clamp(1rem, 0.95rem + 0.25vw, 1.0625rem);
+      line-height: 1.65;
+      color: var(--tinta);
+      background: var(--bege);
+      overflow-x: hidden;
+    }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.12; color: var(--tinta); }
+    p { margin: 0 0 1rem; }
+    img { max-width: 100%; height: auto; }
+    .wrap { width: min(100% - 2.5rem, var(--largura)); margin-inline: auto; }
+
+    .sobretitulo {
+      display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+      color: var(--terracota); margin-bottom: .9rem;
+    }
+    .titulo-secao { max-width: 40rem; margin-bottom: clamp(2rem, 5vw, 3.25rem); }
+    .titulo-secao h2 { font-size: clamp(1.75rem, 1.3rem + 2vw, 2.6rem); margin: 0 0 .85rem; }
+    .titulo-secao p { color: var(--tinta-suave); margin: 0; }
+    .titulo-secao.centro { margin-inline: auto; text-align: center; }
+
+    /* ---------- Botão WhatsApp ---------- */
+    .btn-wa {
+      display: inline-flex; align-items: center; justify-content: center; gap: .65rem;
+      min-height: 56px; padding: .95rem 1.75rem;
+      font-family: var(--sans); font-weight: 700; font-size: 1.02rem; line-height: 1.25; text-align: center;
+      color: #fff; background: var(--terracota);
+      border: 0; border-radius: var(--raio-btn);
+      text-decoration: none;
+      box-shadow: 0 10px 24px -12px rgba(142, 62, 31, .55);
+      transition: background-color .2s ease, transform .2s ease;
+    }
+    .btn-wa:hover { background: var(--terracota-escuro); color: #fff; transform: translateY(-1px); }
+    .btn-wa:focus-visible { outline: 3px solid var(--salvia); outline-offset: 3px; }
+    .btn-wa svg { width: 22px; height: 22px; flex: none; }
+    .nota { font-size: .9rem; color: var(--tinta-suave); margin-top: .85rem; display: flex; align-items: center; gap: .45rem; }
+    .nota svg { width: 16px; height: 16px; color: var(--salvia); flex: none; }
+
+    /* ---------- Topo ---------- */
+    .topo { padding-block: 1.25rem; }
+    .topo .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .marca { display: inline-flex; flex-direction: column; text-decoration: none; color: var(--tinta); line-height: 1; }
+    .marca strong { font-family: var(--serif); font-weight: 600; font-size: 1.35rem; letter-spacing: .08em; text-transform: uppercase; }
+    .marca span { font-size: .68rem; letter-spacing: .38em; text-transform: uppercase; color: var(--terracota); margin-top: .35rem; }
+    .topo-link {
+      display: none; font-weight: 700; font-size: .92rem; color: var(--terracota-escuro); text-decoration: none;
+      padding: .6rem 1.1rem; border: 1.5px solid currentColor; border-radius: var(--raio-btn);
+      transition: background-color .2s ease, color .2s ease;
+    }
+    .topo-link:hover { background: var(--terracota-escuro); color: #fff; }
+    .topo-link:focus-visible { outline: 3px solid var(--salvia); outline-offset: 3px; }
+    @media (min-width: 640px) { .topo-link { display: inline-block; } }
+
+    /* ---------- Hero ---------- */
+    .hero { padding-top: clamp(1rem, 3vw, 2.5rem); overflow: hidden; }
+    .hero-grid { display: grid; gap: clamp(1.5rem, 4vw, 3rem); align-items: end; }
+    .hero-texto { padding-bottom: clamp(0rem, 4vw, 4.5rem); }
+    .selo {
+      display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--salvia); background: var(--salvia-claro); padding: .4rem .85rem; border-radius: var(--raio-btn); margin-bottom: 1.25rem;
+    }
+    .hero h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 3.9rem); margin: 0 0 1.25rem; letter-spacing: -.01em; }
+    .hero h1 em { font-style: italic; font-weight: 500; color: var(--terracota); }
+    .hero .sub { font-size: clamp(1.05rem, 1rem + .35vw, 1.2rem); color: var(--tinta-suave); max-width: 34rem; margin-bottom: 2rem; }
+
+    .hero-foto { position: relative; margin: 0; width: 100%; max-width: 480px; justify-self: center; }
+    .hero-foto::before { /* arco terracota atrás do recorte */
+      /* borda direita alinhada à borda da foto: a mão "sai" do arco em vez de parecer cortada */
+      content: ""; position: absolute; left: 10%; right: 0; bottom: 0; top: 14%;
+      border-radius: 999px 999px 0 0;
+      background: linear-gradient(180deg, var(--terracota-claro) 0%, #E7C3AC 100%);
+    }
+    .hero-foto::after { /* aro sálvia deslocado */
+      content: ""; position: absolute; left: 0; right: 12%; bottom: 0; top: 9%;
+      border-radius: 999px 999px 0 0; border: 1.5px solid rgba(79, 107, 82, .45); border-bottom: 0;
+    }
+    .hero-foto img { position: relative; z-index: 1; display: block; width: 100%; height: auto; }
+
+    @media (min-width: 900px) {
+      .hero-grid { grid-template-columns: 1.1fr .9fr; }
+      .hero-foto { justify-self: end; }
+    }
+
+    /* ---------- Faixa de identificação ---------- */
+    .faixa { background: var(--tinta); color: var(--bege); padding-block: var(--esp-secao); }
+    .faixa h2 { color: var(--branco); }
+    .faixa .titulo-secao p { color: #CFC3B8; }
+    .faixa .sobretitulo { color: #E7A47F; }
+    .lista-dores { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+    @media (min-width: 640px) { .lista-dores { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 992px) { .lista-dores { grid-template-columns: repeat(3, 1fr); } }
+    .lista-dores li {
+      display: flex; gap: .9rem; align-items: flex-start;
+      padding: 1.25rem 1.35rem; border-radius: var(--raio);
+      background: rgba(246, 239, 231, .06); border: 1px solid rgba(246, 239, 231, .12);
+    }
+    .lista-dores svg { width: 22px; height: 22px; flex: none; color: #E7A47F; margin-top: .15rem; }
+    .lista-dores strong { display: block; color: var(--branco); font-weight: 700; margin-bottom: .2rem; }
+    .lista-dores span { color: #CFC3B8; font-size: .95rem; }
+
+    /* ---------- Diferenciais ---------- */
+    .diferenciais { padding-block: var(--esp-secao); background: var(--branco); }
+    .lista-dif { list-style: none; padding: 0; margin: 0; display: grid; gap: clamp(1.75rem, 4vw, 2.5rem); }
+    @media (min-width: 768px) { .lista-dif { grid-template-columns: repeat(3, 1fr); } }
+    .item-dif { border-top: 2px solid var(--areia); padding-top: 1.5rem; }
+    .item-dif .icone {
+      width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+      background: var(--bege); color: var(--terracota); margin-bottom: 1.1rem;
+    }
+    .item-dif .icone svg { width: 26px; height: 26px; }
+    .item-dif h3 { font-size: 1.3rem; margin: 0 0 .6rem; }
+    .item-dif p { color: var(--tinta-suave); margin: 0; }
+
+    /* ---------- Sobre ---------- */
+    .sobre { padding-block: var(--esp-secao); }
+    .sobre-grid { display: grid; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+    @media (min-width: 900px) { .sobre-grid { grid-template-columns: .85fr 1.15fr; } }
+    .sobre-foto { position: relative; margin: 0; max-width: 440px; width: 100%; justify-self: center; }
+    .sobre-foto img {
+      position: relative; z-index: 1; display: block; width: 100%; height: auto;
+      aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--raio) var(--raio) 220px 220px;
+    }
+    .sobre-foto::before {
+      content: ""; position: absolute; inset: 1.25rem -1.25rem -1.25rem 1.25rem;
+      border-radius: var(--raio) var(--raio) 220px 220px; background: var(--salvia-claro);
+    }
+    .sobre h2 { font-size: clamp(1.75rem, 1.3rem + 2vw, 2.6rem); margin: 0 0 1.1rem; }
+    .sobre p { color: var(--tinta-suave); }
+    .credencial {
+      display: flex; gap: .75rem; align-items: center; margin: 1.5rem 0;
+      padding: 1rem 1.2rem; background: var(--branco); border-radius: var(--raio); border-left: 4px solid var(--salvia);
+    }
+    .credencial svg { width: 26px; height: 26px; flex: none; color: var(--salvia); }
+    .credencial span { font-weight: 500; color: var(--tinta); }
+    .citacao {
+      margin: 1.75rem 0 0; padding: 0; font-family: var(--serif); font-style: italic; font-weight: 500;
+      font-size: clamp(1.2rem, 1.05rem + .6vw, 1.45rem); line-height: 1.4; color: var(--terracota-escuro);
+    }
+    .citacao footer { margin-top: .5rem; font-family: var(--sans); font-style: normal; font-size: .88rem; font-weight: 500; color: var(--tinta-suave); }
+
+    /* ---------- Dor (educação) ---------- */
+    .dor { padding-block: var(--esp-secao); background: var(--salvia-claro); }
+    .lista-dor { list-style: none; padding: 0; margin: 0; display: grid; gap: 1.25rem; counter-reset: dor; }
+    @media (min-width: 768px) { .lista-dor { grid-template-columns: repeat(3, 1fr); } }
+    .lista-dor li { background: var(--branco); border-radius: var(--raio); padding: clamp(1.5rem, 3vw, 2rem); counter-increment: dor; }
+    .lista-dor li::before {
+      content: "0" counter(dor); display: block; font-family: var(--serif); font-weight: 600; font-size: 2.2rem; line-height: 1;
+      color: var(--terracota); margin-bottom: 1rem;
+    }
+    .lista-dor h3 { font-size: 1.2rem; margin: 0 0 .5rem; }
+    .lista-dor p { color: var(--tinta-suave); margin: 0; }
+
+    /* ---------- Como funciona ---------- */
+    .passos { padding-block: var(--esp-secao); background: var(--branco); }
+    .lista-passos { list-style: none; padding: 0; margin: 0 0 clamp(2.5rem, 5vw, 3.5rem); display: grid; gap: 2rem; }
+    @media (min-width: 768px) { .lista-passos { grid-template-columns: repeat(3, 1fr); } }
+    .lista-passos li { position: relative; padding-left: 3.75rem; }
+    .lista-passos .num {
+      position: absolute; left: 0; top: 0; width: 2.75rem; height: 2.75rem; border-radius: 50%;
+      display: grid; place-items: center; font-weight: 700; color: #fff; background: var(--salvia);
+    }
+    .lista-passos h3 { font-size: 1.2rem; margin: .35rem 0 .45rem; }
+    .lista-passos p { color: var(--tinta-suave); margin: 0; }
+    .passos .acao { text-align: center; }
+    .passos .acao .nota { justify-content: center; }
+
+    /* ---------- CTA final ---------- */
+    .cta-final { padding-block: var(--esp-secao); background: var(--salvia); color: var(--bege); text-align: center; }
+    .cta-final h2 { color: var(--branco); font-size: clamp(1.8rem, 1.3rem + 2.2vw, 2.8rem); margin: 0 auto 1rem; max-width: 22ch; }
+    .cta-final p { max-width: 36rem; margin: 0 auto 2rem; color: #EAF0E7; }
+    .cta-final .btn-wa { background: var(--bege); color: var(--terracota-escuro); box-shadow: none; }
+    .cta-final .btn-wa:hover { background: var(--branco); color: var(--terracota-escuro); }
+    .cta-final .btn-wa:focus-visible { outline-color: var(--branco); }
+    .local {
+      display: inline-flex; align-items: center; gap: .55rem; margin-top: 2rem;
+      font-size: .95rem; color: #EAF0E7; font-style: normal;
+    }
+    .local svg { width: 20px; height: 20px; flex: none; color: var(--bege); }
+
+    /* ---------- Rodapé ---------- */
+    .rodape { padding-block: 2rem; font-size: .9rem; color: var(--tinta-suave); }
+    .rodape .wrap { display: flex; flex-wrap: wrap; gap: .75rem 2rem; justify-content: space-between; align-items: center; }
+    .rodape a { color: var(--tinta); font-weight: 500; }
+    .rodape a:focus-visible { outline: 2px solid var(--terracota); outline-offset: 2px; }
+
+    @media (max-width: 575.98px) {
+      .btn-wa { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ícone do WhatsApp reutilizado nos botões -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.040-.2-.31a8.230 8.230 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.24 8.24 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.840-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+  </svg>
+
+  <!-- Topo -->
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="#inicio" aria-label="Nayara Lima, fisioterapeuta — início">
+        <strong>Nayara Lima</strong>
+        <span>Fisioterapeuta</span>
+      </a>
+      <a class="topo-link" href="https://wa.me/5532998663292?text=Ol%C3%A1%2C%20Nayara!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20fisioterapia." target="_blank" rel="noopener">Agendar avaliação</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-texto">
+          <span class="selo">Fisioterapia para dor e reabilitação</span>
+          <h1>Sua dor é muito mais do que você imagina — e o <em>movimento</em> é parte da solução.</h1>
+          <p class="sub">Tratamento individualizado, baseado em ciência, para você entender o próprio corpo, sair da dor e voltar a se mover com segurança.</p>
+          <a class="btn-wa" href="https://wa.me/5532998663292?text=Ol%C3%A1%2C%20Nayara!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20fisioterapia." target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>
+            Agendar minha avaliação
+          </a>
+          <p class="nota"><svg aria-hidden="true"><use href="#i-check"/></svg> Converse direto com a Nayara, sem compromisso.</p>
+        </div>
+
+        <figure class="hero-foto">
+          <img src="assets/nayara-hero.webp" width="720" height="894" fetchpriority="high"
+               alt="Fisioterapeuta Nayara Lima sorrindo, de uniforme bege com sua logo, segurando uma bola de exercício">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. Para quem é -->
+    <section class="faixa" aria-labelledby="titulo-faixa">
+      <div class="wrap">
+        <div class="titulo-secao">
+          <span class="sobretitulo">Para quem é</span>
+          <h2 id="titulo-faixa">Você se reconhece em alguma dessas situações?</h2>
+          <p>Se a dor ou a limitação já começou a mudar a sua rotina, é hora de olhar para isso com cuidado.</p>
+        </div>
+        <ul class="lista-dores">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Dor que não passa</strong><span>Coluna, pescoço, ombros ou articulações que incomodam há semanas — ou anos.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Medo de se movimentar</strong><span>Você evita posições e atividades com receio de piorar.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Recuperação de lesão ou fratura</strong><span>Precisa recuperar força, equilíbrio e confiança depois de um problema.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Autonomia na maturidade</strong><span>Quer continuar fazendo as coisas do dia a dia com independência.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Voltar a treinar</strong><span>Quer retomar a corrida, a academia ou o esporte sem a dor no caminho.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Mais saúde no dia a dia</strong><span>Busca transformar o movimento em hábito, com orientação de verdade.</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Diferenciais -->
+    <section class="diferenciais" aria-labelledby="titulo-dif">
+      <div class="wrap">
+        <div class="titulo-secao">
+          <span class="sobretitulo">O atendimento</span>
+          <h2 id="titulo-dif">Um cuidado pensado para você, não só para a sua lesão.</h2>
+          <p>Cada pessoa chega com uma história, uma rotina e um jeito de se mover. O tratamento parte daí.</p>
+        </div>
+
+        <ul class="lista-dif">
+          <li class="item-dif">
+            <div class="icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.240A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24A2.5 2.5 0 0 0 14.5 2Z"/></svg>
+            </div>
+            <h3>A dor vista por inteiro</h3>
+            <p>Dor não é só lesão: sono, rotina e emoções também pesam. Você entende o que está acontecendo e para de ter medo de se mexer.</p>
+          </li>
+          <li class="item-dif">
+            <div class="icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+            </div>
+            <h3>Plano feito sob medida</h3>
+            <p>Exercícios escolhidos para a sua necessidade e ajustados conforme a sua evolução, com atenção do início ao fim.</p>
+          </li>
+          <li class="item-dif">
+            <div class="icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19c4 0 5-3 8-7s4-7 8-7"/><path d="M16 5h4v4"/></svg>
+            </div>
+            <h3>Ciência a favor da sua evolução</h3>
+            <p>Condutas atualizadas e baseadas em evidência para você ganhar autonomia e transformar o movimento em hábito.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Sobre a Nayara -->
+    <section class="sobre" aria-labelledby="titulo-sobre">
+      <div class="wrap sobre-grid">
+        <figure class="sobre-foto">
+          <img src="assets/nayara-sobre.webp" width="807" height="1076" loading="lazy" decoding="async"
+               alt="Nayara Lima no consultório, de uniforme bege, segurando duas bolas de exercício ao lado do espaldar">
+        </figure>
+        <div>
+          <span class="sobretitulo">Quem vai cuidar de você</span>
+          <h2 id="titulo-sobre">Prazer, eu sou a Nayara.</h2>
+          <p>Sou fisioterapeuta e acredito que o movimento é uma das principais formas de o corpo se comunicar com o mundo. É por meio dele que nos adaptamos, aprendemos e criamos novas possibilidades — inclusive para sair da dor.</p>
+          <p>Por isso, meu trabalho vai além de prescrever exercícios: eu ajudo cada paciente a conhecer o próprio corpo, respeitar seus limites e conquistar, aos poucos, um movimento de mais qualidade.</p>
+          <div class="credencial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+            <span>Pós-graduanda em Complexidade e Movimento Humano</span>
+          </div>
+          <blockquote class="citacao">
+            “Tudo é feito com carinho, dedicação e de forma individualizada.”
+            <footer>— Nayara Lima</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Entendendo a dor -->
+    <section class="dor" aria-labelledby="titulo-dor">
+      <div class="wrap">
+        <div class="titulo-secao">
+          <span class="sobretitulo">Entendendo a dor</span>
+          <h2 id="titulo-dor">O que pouca gente te conta sobre a dor.</h2>
+          <p>Entender o que acontece no seu corpo já é parte do tratamento.</p>
+        </div>
+        <ol class="lista-dor">
+          <li>
+            <h3>Dor não é sinônimo de dano</h3>
+            <p>Sono, estresse, emoções e hábitos influenciam o quanto você sente. Por isso o tratamento olha para você como um todo.</p>
+          </li>
+          <li>
+            <h3>Seus limites não são fixos</h3>
+            <p>O corpo é um sistema adaptável. Com o estímulo certo, ele ganha força, confiança e novas possibilidades.</p>
+          </li>
+          <li>
+            <h3>Mover-se é parte da cura</h3>
+            <p>Explorar posturas e movimentos que você costuma evitar, com orientação, pode aliviar os sintomas em vez de piorá-los.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. Como funciona -->
+    <section class="passos" aria-labelledby="titulo-passos">
+      <div class="wrap">
+        <div class="titulo-secao centro">
+          <span class="sobretitulo">Como funciona</span>
+          <h2 id="titulo-passos">Começar é simples.</h2>
+        </div>
+        <ol class="lista-passos">
+          <li>
+            <span class="num" aria-hidden="true">1</span>
+            <h3>Chame no WhatsApp</h3>
+            <p>Conte o que você está sentindo e combine o melhor horário diretamente com a Nayara.</p>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">2</span>
+            <h3>Avaliação individual</h3>
+            <p>No consultório, ela escuta a sua história, avalia como você se move e entende os seus objetivos.</p>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">3</span>
+            <h3>Plano e acompanhamento</h3>
+            <p>Você recebe um tratamento feito para você, ajustado a cada etapa da sua evolução.</p>
+          </li>
+        </ol>
+        <div class="acao">
+          <a class="btn-wa" href="https://wa.me/5532998663292?text=Ol%C3%A1%2C%20Nayara!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20fisioterapia." target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>
+            Quero agendar minha avaliação
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CTA final -->
+    <section class="cta-final" aria-labelledby="titulo-cta">
+      <div class="wrap">
+        <h2 id="titulo-cta">Dá para viver com menos dor. Vamos começar?</h2>
+        <p>Conte o que você está sentindo pelo WhatsApp. A Nayara responde e combina com você o melhor horário para a avaliação.</p>
+        <a class="btn-wa" href="https://wa.me/5532998663292?text=Ol%C3%A1%2C%20Nayara!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20fisioterapia." target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>
+          Falar com a Nayara no WhatsApp
+        </a>
+        <div>
+          <address class="local">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            Galeria Paula Guedes, 20 · Shopping Maria Clara · Loja 05
+          </address>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="wrap">
+      <span>© <span id="ano">2026</span> Nayara Lima · Fisioterapeuta</span>
+      <a href="https://www.instagram.com/nayaralima_fisio_/" target="_blank" rel="noopener">@nayaralima_fisio_</a>
+    </div>
+  </footer>
+
+  <script>document.getElementById('ano').textContent = new Date().getFullYear();</script>
+</body>
+</html>

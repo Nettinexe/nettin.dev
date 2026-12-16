@@ -18,6 +18,12 @@
       "runtimeExecutable": "py",
       "runtimeArgs": ["-m", "http.server", "8082", "--directory", "base-consultoria"],
       "port": 8082
+    },
+    {
+      "name": "nayara-fisio",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-m", "http.server", "8083", "--directory", "nayaralima-fisio"],
+      "port": 8083
     }
   ]
 }
