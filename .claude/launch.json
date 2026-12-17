@@ -24,6 +24,12 @@
       "runtimeExecutable": "py",
       "runtimeArgs": ["-m", "http.server", "8083", "--directory", "nayaralima-fisio"],
       "port": 8083
+    },
+    {
+      "name": "minha-dieta",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-m", "http.server", "8084", "--directory", "minha-dieta"],
+      "port": 8084
     }
   ]
 }
